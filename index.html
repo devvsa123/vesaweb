@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesa Web</title>
+<meta name="claude:search" content="Página de vendas da Vesa Web, que oferece sites prontos para condomínios por assinatura mensal. Mostra um exemplo de site de condomínio com mural de avisos e reservas, os quatro modelos com preços, como funciona a contratação e perguntas frequentes. Parecido com uma landing page de SaaS.">
+<meta name="description" content="Sites para condomínios: comunicados, documentos, reservas e ocorrências em um só lugar. A partir de R$ 39 por mês, sem fidelidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f6);--mute:light-dark(#4a5260,#a9b1bf);
+--blue:#1747d1;--blue2:light-dark(#e8eefc,#16213d);--sun:#ffc93c;--coral:#ff5a3c;--line:light-dark(#dde2ea,#283040);--card:light-dark(#ffffff,#161b24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(34px,5.2vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:21px}
+p{margin:0 0 1em}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.pri{background:var(--sun);color:#111418}
+.pri:hover{background:#ffd866}
+.sec{border-color:currentColor}
+
+/* navegação */
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;text-decoration:none}
+.logo svg{flex:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;font-weight:600}
+nav ul a:hover{text-decoration:underline}
+nav .btn{min-height:42px}
+@media(max-width:760px){nav ul{display:none}nav .btn{margin-left:auto}}
+
+/* topo */
+.hero{background:var(--blue);color:#fff;padding-top:clamp(28px,4vw,56px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(18px,1.8vw,21px);max-width:34ch;color:#dfe7ff}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hero small{color:#c5d3ff;font-size:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* prévia do site de exemplo */
+.mock{background:#fff;color:#111418;border-radius:14px;box-shadow:0 30px 60px rgba(4,16,60,.45);overflow:hidden;font-size:14px;line-height:1.4}
+.bar{display:flex;align-items:center;gap:6px;background:#eef1f6;padding:10px 12px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#c9ced8;flex:none}
+.bar span{margin-left:8px;background:#fff;border-radius:6px;padding:4px 10px;color:#4a5260;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mhead{position:relative;height:150px;background:linear-gradient(#7fb4ff,#cfe3ff)}
+.mhead svg{position:absolute;inset:auto 0 0 0;width:100%;height:140px}
+.mhead b{position:absolute;left:16px;top:14px;font-size:20px;color:#0b2a7a}
+.mbody{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;padding:14px}
+.mbox{border:1px solid #e3e7ee;border-radius:10px;padding:10px 12px}
+.mbox h4{margin:0 0 8px;font-size:14px}
+.av{display:flex;gap:8px;padding:6px 0;border-top:1px solid #eef1f6}
+.av:first-of-type{border-top:0}
+.av em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--coral);border-radius:4px;padding:1px 6px;height:fit-content}
+.av em.n{background:#1747d1}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center;font-size:12px}
+.cal span{padding:4px 0;border-radius:4px;background:#f2f4f8}
+.cal .x{background:var(--sun);font-weight:800}
+.cal .h{background:none;color:#4a5260;font-weight:600}
+.mfoot{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 14px}
+.mfoot span{background:#e8eefc;color:#0b2a7a;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600}
+.note{font-size:13px;color:#c5d3ff;margin-top:10px}
+@media(max-width:480px){.mbody{grid-template-columns:minmax(0,1fr)}}
+
+/* problema */
+.prob .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.prob ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.prob li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border-radius:12px;background:var(--blue2)}
+.prob li svg{width:44px;height:44px}
+.prob li b{display:block}
+@media(max-width:760px){.prob .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* como funciona */
+.steps{background:var(--sun);color:#111418}
+.steps ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 24px 0 0;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#111418;color:var(--sun);font-weight:800;font-size:22px;margin-bottom:14px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;left:52px;right:0;top:25px;height:3px;background:#111418}
+.steps li:last-child::after{display:none}
+@media(max-width:760px){.steps ol{grid-template-columns:minmax(0,1fr);gap:22px}.steps li::after{display:none}}
+
+/* modelos */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.plan{display:flex;flex-direction:column;border:2px solid var(--line);border-radius:16px;padding:22px;background:var(--card)}
+.plan.top{border-color:var(--blue);box-shadow:0 12px 30px rgba(23,71,209,.18)}
+.plan .tag{align-self:flex-start;background:var(--coral);color:#fff;font-size:13px;font-weight:800;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.plan .price{font-size:40px;font-weight:800;line-height:1;margin:6px 0 4px}
+.plan .price small{font-size:16px;font-weight:600;color:var(--mute)}
+.plan .sub{color:var(--mute);font-size:15px;min-height:3em}
+.plan ul{margin:10px 0 20px;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;flex:1}
+.plan li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}
+.plan li::before{content:"";width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan li.plus{font-weight:600}
+.plan .btn{width:100%;margin-top:8px}
+.plan .demo{background:transparent;color:var(--ink);border-color:var(--line)}
+.extra{margin-top:18px;color:var(--mute);font-size:15px}
+
+/* síndicos */
+.adm{background:var(--blue);color:#fff}
+.adm .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+.adm .big{font-size:clamp(56px,8vw,96px);font-weight:800;line-height:1;color:var(--sun)}
+.adm p{color:#dfe7ff;max-width:52ch}
+@media(max-width:760px){.adm .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* dúvidas */
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:800;font-size:18px;min-height:52px;display:flex;align-items:center;list-style:none;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:26px;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);max-width:68ch}
+
+/* chamada final e rodapé */
+.end{background:var(--coral);color:#fff;text-align:center}
+.end p{max-width:46ch;margin-inline:auto;font-size:19px}
+.end .btn{margin-top:10px}
+footer{background:#0b1430;color:#c5d3ff;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center}
+footer .logo{color:#fff}
+footer span{flex:1 1 200px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Vesa Web, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#ffc93c"/><path d="M7 15 17 7l10 8v12H7z" fill="#1747d1"/><path d="M12 27v-7h10v7" fill="#ffc93c"/><rect x="14.5" y="11.5" width="5" height="4" rx="1" fill="#ffc93c"/></svg>
+      Vesa Web
+    </a>
+    <ul>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#modelos">Modelos e preços</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+    <a class="btn pri" href="#modelos">Ver modelos</a>
+  </div>
+</nav>
+
+<header class="hero band" id="topo">
+  <div class="wrap">
+    <div>
+      <h1>O site do seu condomínio, no ar em 48 horas.</h1>
+      <p class="lead">Comunicados, documentos, reservas e ocorrências em um só lugar, num endereço que todo morador consegue abrir no celular.</p>
+      <div class="acts">
+        <a class="btn pri" href="#modelos">Ver modelos e preços</a>
+        <a class="btn sec" id="wa-topo" href="#contato">Falar no WhatsApp</a>
+      </div>
+      <small>A partir de R$ 39 por mês. Sem fidelidade, cancele quando quiser.</small>
+    </div>
+
+    <div>
+      <div class="mock" role="img" aria-label="Exemplo de site de condomínio com mural de avisos e calendário de reservas">
+        <div class="bar"><i></i><i></i><i></i><span>jardimdasflores.vesaweb.com.br</span></div>
+        <div class="mhead">
+          <b>Residencial Jardim das Flores</b>
+          <svg viewBox="0 0 600 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <ellipse cx="300" cy="150" rx="420" ry="40" fill="#7cc576"/>
+            <rect x="70" y="40" width="130" height="100" fill="#f4e7d3"/><rect x="70" y="40" width="22" height="100" fill="#e2d1b8"/>
+            <rect x="230" y="10" width="150" height="130" fill="#ffffff"/><rect x="230" y="10" width="26" height="130" fill="#e6ebf3"/>
+            <rect x="410" y="50" width="120" height="90" fill="#f4e7d3"/><rect x="410" y="50" width="20" height="90" fill="#e2d1b8"/>
+            <g fill="#7fb4ff">
+              <rect x="105" y="56" width="18" height="16"/><rect x="140" y="56" width="18" height="16"/><rect x="170" y="56" width="18" height="16"/>
+              <rect x="105" y="88" width="18" height="16"/><rect x="140" y="88" width="18" height="16"/><rect x="170" y="88" width="18" height="16"/>
+              <rect x="268" y="26" width="20" height="16"/><rect x="304" y="26" width="20" height="16"/><rect x="340" y="26" width="20" height="16"/>
+              <rect x="268" y="56" width="20" height="16"/><rect x="304" y="56" width="20" height="16"/><rect x="340" y="56" width="20" height="16"/>
+              <rect x="268" y="86" width="20" height="16"/><rect x="340" y="86" width="20" height="16"/>
+              <rect x="442" y="66" width="18" height="16"/><rect x="474" y="66" width="18" height="16"/><rect x="504" y="66" width="16" height="16"/>
+            </g>
+            <rect x="296" y="104" width="30" height="36" fill="#1747d1"/>
+            <circle cx="40" cy="112" r="26" fill="#3f9a4a"/><rect x="37" y="118" width="6" height="22" fill="#7a5233"/>
+            <circle cx="565" cy="108" r="30" fill="#3f9a4a"/><rect x="562" y="116" width="6" height="24" fill="#7a5233"/>
+            <circle cx="215" cy="122" r="16" fill="#58b061"/>
+          </svg>
+        </div>
+        <div class="mbody">
+          <div class="mbox">
+            <h4>Mural de avisos</h4>
+            <div class="av"><em>Hoje</em><span>Limpeza da caixa d'água na quinta, das 8h às 12h.</span></div>
+            <div class="av"><em class="n">Novo</em><span>Ata da assembleia de novembro disponível em Documentos.</span></div>
+            <div class="av"><em class="n">Aviso</em><span>Coleta de recicláveis passa a ser às terças.</span></div>
+          </div>
+          <div class="mbox">
+            <h4>Reservar salão de festas</h4>
+            <div class="cal">
+              <span class="h">D</span><span class="h">S</span><span class="h">T</span><span class="h">Q</span><span class="h">Q</span><span class="h">S</span><span class="h">S</span>
+              <span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span class="x">19</span><span class="x">20</span>
+              <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="x">27</span>
+            </div>
+          </div>
+        </div>
+        <div class="mfoot"><span>Documentos</span><span>Ocorrências</span><span>Contatos úteis</span><span>Enquetes</span></div>
+      </div>
+      <p class="note">Condomínio e avisos de exemplo, no modelo Padrão.</p>
+    </div>
+  </div>
+</header>
+
+<section class="prob band">
+  <div class="wrap">
+    <div>
+      <h2>Chega de aviso perdido no grupo.</h2>
+      <p>O grupo de WhatsApp mistura recado importante com bom-dia. O regimento está numa pasta da administradora, e a reserva do salão fica num caderno da portaria. O site junta tudo isso num lugar só, com endereço próprio.</p>
+    </div>
+    <ul>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#1747d1"/><path d="M12 15h20v14H18l-6 5z" fill="#ffc93c"/></svg>
+        <div><b>Comunicados que ficam</b>Cada aviso tem data e continua no mural, para quem chegou depois ler também.</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#1747d1"/><path d="M14 10h12l6 6v18H14z" fill="#fff"/><path d="M26 10v6h6" fill="#ffc93c"/><path d="M18 22h10M18 26h10M18 30h6" stroke="#1747d1" stroke-width="2"/></svg>
+        <div><b>Documentos sempre à mão</b>Convenção, regimento, atas e prestação de contas para baixar a qualquer hora.</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#1747d1"/><rect x="11" y="13" width="22" height="20" rx="3" fill="#fff"/><rect x="11" y="13" width="22" height="6" fill="#ffc93c"/><rect x="24" y="24" width="5" height="5" fill="#ff5a3c"/></svg>
+        <div><b>Reservas sem conflito</b>O morador vê os dias livres e reserva o salão ou a churrasqueira pelo celular.</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="steps band" id="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <ol>
+      <li><h3>Escolha o modelo</h3><p>Veja a demonstração de cada modelo e escolha o que serve ao seu condomínio.</p></li>
+      <li><h3>Assine e conte como ele é</h3><p>Pague por Pix, boleto ou cartão. Em seguida, envie nome, logo, fotos e contatos num formulário curto.</p></li>
+      <li><h3>Receba o site no ar</h3><p>Em até 48 horas você recebe o link para aprovar. Os ajustes estão incluídos e depois é só divulgar aos moradores.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="modelos">
+  <div class="wrap">
+    <h2>Modelos e preços</h2>
+    <p>Todos os modelos têm logo, cores e fotos do seu condomínio, funcionam no celular e não têm fidelidade.</p>
+    <div class="grid" id="planos"></div>
+    <p class="extra">Endereço próprio, como seucondominio.com.br, é opcional e custa cerca de R$ 40 por ano, pagos ao Registro.br.</p>
+  </div>
+</section>
+
+<section class="adm band">
+  <div class="wrap">
+    <div>
+      <h2>Síndico profissional ou administradora?</h2>
+      <p>Se você cuida de vários condomínios, cada um ganha seu site com o mesmo padrão de qualidade, e você paga menos por site.</p>
+      <a class="btn pri" id="wa-adm" href="#contato">Pedir uma proposta</a>
+    </div>
+    <div>
+      <div class="big">15%</div>
+      <p>de desconto em cada site a partir de 3 condomínios.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq band" id="duvidas">
+  <div class="wrap">
+    <h2>Dúvidas frequentes</h2>
+    <details><summary>Tem fidelidade ou multa para cancelar?</summary><p>Não. A assinatura é mensal e você pode cancelar quando quiser. O site fica no ar até o fim do mês já pago.</p></details>
+    <details><summary>Quem atualiza os avisos e documentos?</summary><p>O síndico, por um painel simples. Se preferir, a Vesa Web publica para você uma vez por semana: basta mandar o texto ou o arquivo.</p></details>
+    <details><summary>Os moradores precisam instalar algum aplicativo?</summary><p>Não. O site abre no navegador de qualquer celular ou computador. Basta compartilhar o link.</p></details>
+    <details><summary>Como funciona a área de moradores?</summary><p>Nos modelos Padrão, Avançado e Customizado, documentos internos e reservas ficam numa área com acesso liberado só para os moradores cadastrados.</p></details>
+    <details><summary>E os dados dos moradores?</summary><p>Ficam só no site do seu condomínio. A Vesa Web não vende nem compartilha esses dados com ninguém.</p></details>
+    <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Pix, boleto e cartão de crédito, com cobrança automática todo mês.</p></details>
+  </div>
+</section>
+
+<section class="end band" id="contato">
+  <div class="wrap">
+    <h2>Vamos colocar o seu condomínio no ar?</h2>
+    <p>Escolha um modelo ou fale com a gente para tirar dúvidas antes de assinar.</p>
+    <a class="btn pri" href="#modelos">Ver modelos</a>
+    <a class="btn sec" id="wa-fim" href="#contato">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="logo" href="#topo">Vesa Web</a>
+    <span>Sites para condomínios.</span>
+    <span id="contatos">contato@vesaweb.com.br</span>
+  </div>
+</footer>
+
+<script>
+{
+// Configuração: troque pelos links reais do Asaas, do WhatsApp e das demonstrações
+const cfg = {
+  whatsapp: "", // ex.: "5521999999999"
+  planos: [
+    {nome:"Básico", preco:39, sub:"Uma página com o essencial para os moradores.",
+     itens:["Apresentação e fotos","Contatos do síndico, portaria e administradora","Mural de avisos","Documentos para baixar","Horários e mapa"],
+     demo:"", assinar:""},
+    {nome:"Padrão", preco:59, destaque:"Mais escolhido", sub:"Tudo do Básico, com área de moradores.",
+     itens:["Tudo do Básico","Área de moradores com senha","Reserva de salão e churrasqueira","Ocorrências e sugestões","Atas e prestação de contas","Enquetes"],
+     demo:"", assinar:""},
+    {nome:"Avançado", preco:89, sub:"Tudo do Padrão, para condomínios maiores.",
+     itens:["Tudo do Padrão","Calendário de manutenções e assembleias","Cadastro de visitantes e prestadores","Achados e perdidos","Classificados entre moradores","Aviso de comunicados por e-mail ou WhatsApp"],
+     demo:"", assinar:""},
+    {nome:"Customizado", preco:119, aPartir:true, sub:"Você escolhe os módulos e o visual.",
+     itens:["Módulos à sua escolha","Design exclusivo: cores, fontes e seções","Módulos extras sob consulta"],
+     demo:"", assinar:""}
+  ]
+};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa = cfg.whatsapp ? "https://wa.me/" + cfg.whatsapp : "#contato";
+
+document.getElementById("planos").innerHTML = cfg.planos.map(p => `
+  <article class="plan${p.destaque ? " top" : ""}">
+    ${p.destaque ? `<span class="tag">${esc(p.destaque)}</span>` : ""}
+    <h3>${esc(p.nome)}</h3>
+    <div class="price">${p.aPartir ? "<small>a partir de </small>" : ""}R$ ${p.preco}<small>/mês</small></div>
+    <p class="sub">${esc(p.sub)}</p>
+    <ul>${p.itens.map((t,i) => `<li${i===0 && t.startsWith("Tudo") ? ' class="plus"' : ""}>${esc(t)}</li>`).join("")}</ul>
+    <a class="btn pri" href="${esc(p.assinar || wa)}">${p.aPartir ? "Pedir orçamento" : "Assinar " + esc(p.nome)}</a>
+    <a class="btn demo" href="${esc(p.demo || "#topo")}">Ver demonstração</a>
+  </article>`).join("");
+
+for (const id of ["wa-topo","wa-adm","wa-fim"]) document.getElementById(id).href = wa;
+}
+</script>
+</body>
+</html>
