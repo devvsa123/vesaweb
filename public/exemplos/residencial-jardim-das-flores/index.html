@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residencial Jardim das Flores · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para condomínio: mural de avisos, documentos, reserva de áreas comuns e contatos da administração.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#f5f8f6;--alt:#e6efe9;--card:#fff;--ink:#10241b;--mute:#4f6359;--line:#d6e2da;--main:#1d6b4f;--on:#fff;--acc:#e0a526;--font:Figtree;--head:"Plus Jakarta Sans";--r:12px;--foot:#0c2018}
+.hero{background:var(--main);color:#fff}.hero p.lead{color:#d6efe3}.hero .btn.main{background:#fff;color:var(--main)}
+.notices{display:grid;gap:12px;margin-top:24px}
+.notice{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.notice time{font-weight:800;color:var(--main);font-size:15px;line-height:1.2}
+.notice h3{margin:0;font-size:18px}.notice p{margin:0;color:var(--mute);font-size:15px}
+.tag{font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;background:var(--alt);color:var(--main);white-space:nowrap}
+.tag.urg{background:#fdecc8;color:#7a5200}
+@media(max-width:600px){.notice{grid-template-columns:minmax(0,1fr)}}
+.docs a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
+.docs a span{color:var(--mute);font-weight:400;font-size:14px}
+.book{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px}
+.book label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.book select,.book input{font:inherit;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.book .ok{background:var(--alt);border-radius:10px;padding:12px;font-weight:600;margin:0}
+.book .ok[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Condomínio e dados fictícios.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="color:var(--main)"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#1d6b4f"/><path d="M8 22V12l7-5 7 5v10h-5v-6h-4v6z" fill="#fff"/></svg>Jardim das Flores</a>
+  <nav aria-label="Seções"><a href="#avisos">Avisos</a><a href="#documentos">Documentos</a><a href="#reservas">Reservas</a><a href="#contato">Contato</a></nav>
+  <a class="btn main" href="#reservas">Reservar espaço</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick" style="color:#ffd87a">Portal do morador</span>
+    <h1>Tudo do condomínio em um só lugar.</h1>
+    <p class="lead">Avisos da administração, atas e regimento, reserva do salão e da churrasqueira e contato com a portaria. Sem grupo de WhatsApp lotado.</p>
+    <div class="acts"><a class="btn main" href="#avisos">Ver avisos</a><a class="btn ghost" href="#reservas">Reservar espaço</a></div>
+  </div>
+  <svg viewBox="0 0 400 300" role="img" aria-label="Ilustração de dois prédios residenciais com jardim">
+    <rect y="250" width="400" height="50" fill="#14503a"/>
+    <rect x="60" y="60" width="120" height="190" rx="6" fill="#e6efe9"/><rect x="210" y="100" width="130" height="150" rx="6" fill="#cfe2d6"/>
+    <g fill="#1d6b4f" opacity=".85"><rect x="78" y="80" width="22" height="22" rx="3"/><rect x="110" y="80" width="22" height="22" rx="3"/><rect x="142" y="80" width="22" height="22" rx="3"/><rect x="78" y="118" width="22" height="22" rx="3"/><rect x="110" y="118" width="22" height="22" rx="3"/><rect x="142" y="118" width="22" height="22" rx="3"/><rect x="78" y="156" width="22" height="22" rx="3"/><rect x="110" y="156" width="22" height="22" rx="3"/><rect x="142" y="156" width="22" height="22" rx="3"/><rect x="228" y="120" width="24" height="22" rx="3"/><rect x="264" y="120" width="24" height="22" rx="3"/><rect x="300" y="120" width="24" height="22" rx="3"/><rect x="228" y="158" width="24" height="22" rx="3"/><rect x="264" y="158" width="24" height="22" rx="3"/><rect x="300" y="158" width="24" height="22" rx="3"/></g>
+    <rect x="105" y="200" width="30" height="50" fill="#e0a526"/><rect x="260" y="200" width="30" height="50" fill="#e0a526"/>
+    <g fill="#3f9b6c"><circle cx="30" cy="236" r="22"/><circle cx="196" cy="240" r="16"/><circle cx="370" cy="232" r="24"/></g>
+    <g fill="#f29bb0"><circle cx="24" cy="228" r="4"/><circle cx="38" cy="240" r="4"/><circle cx="364" cy="224" r="4"/><circle cx="378" cy="238" r="4"/></g>
+  </svg>
+</div></section>
+
+<section class="band" id="avisos"><div class="wrap">
+  <h2>Mural de avisos</h2>
+  <p class="mute">Publicados pela administração. Os mais recentes primeiro.</p>
+  <div class="notices">
+    <article class="notice"><time>18 DEZ<br>quinta</time><div><h3>Manutenção dos elevadores do bloco B</h3><p>Das 9h às 13h. Use o elevador de serviço ou as escadas.</p></div><span class="tag urg">Importante</span></article>
+    <article class="notice"><time>20 DEZ<br>sábado</time><div><h3>Confraternização de fim de ano</h3><p>No salão de festas, a partir das 17h. Traga um prato para partilhar.</p></div><span class="tag">Evento</span></article>
+    <article class="notice"><time>05 JAN<br>segunda</time><div><h3>Vencimento da taxa condominial</h3><p>O boleto de janeiro já está disponível com a administradora.</p></div><span class="tag">Financeiro</span></article>
+  </div>
+</div></section>
+
+<section class="band alt" id="documentos"><div class="wrap split">
+  <div>
+    <h2>Documentos</h2>
+    <p class="mute">Atas, regimento interno e prestação de contas sempre à mão. No site real, cada link abre o arquivo em PDF.</p>
+  </div>
+  <div class="docs">
+    <a href="#documentos">Regimento interno <span>PDF · 2025</span></a>
+    <a href="#documentos">Ata da assembleia de novembro <span>PDF · 28/11</span></a>
+    <a href="#documentos">Prestação de contas de outubro <span>PDF · 10/11</span></a>
+    <a href="#documentos">Previsão orçamentária 2027 <span>PDF · 28/11</span></a>
+  </div>
+</div></section>
+
+<section class="band" id="reservas"><div class="wrap split">
+  <div>
+    <h2>Reserva de áreas comuns</h2>
+    <p class="mute">Escolha o espaço e a data. A administração confirma pelo WhatsApp em até 24 horas.</p>
+    <ul class="list"><li>Salão de festas: até 60 pessoas, R$ 150 por uso</li><li>Churrasqueira: até 20 pessoas, R$ 60 por uso</li><li>Quadra: grátis, em blocos de 1 hora</li></ul>
+  </div>
+  <form class="book" id="book">
+    <label>Espaço<select id="esp"><option>Salão de festas</option><option>Churrasqueira</option><option>Quadra</option></select></label>
+    <label>Data<input type="date" id="dt" required></label>
+    <label>Apartamento<input id="apto" placeholder="Ex.: Bloco A, 302" required></label>
+    <button class="btn main" type="submit">Pedir reserva</button>
+    <p class="ok" id="ok" hidden role="status"></p>
+  </form>
+</div></section>
+
+<section class="band alt" id="contato"><div class="wrap">
+  <h2>Contatos</h2>
+  <div class="cards">
+    <div class="card"><div class="ic" aria-hidden="true">🛎️</div><h3>Portaria 24h</h3><p>Ramal 9 ou (21) 0000-0000</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">👤</div><h3>Síndica</h3><p>Atendimento às terças, das 18h às 20h</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🏢</div><h3>Administradora</h3><p>Boletos, 2ª via e acordos</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Residencial Jardim das Flores · condomínio fictício</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+document.getElementById("book").addEventListener("submit", e => {
+  e.preventDefault();
+  const ok = document.getElementById("ok");
+  ok.textContent = "Pedido de reserva do " + document.getElementById("esp").value + " anotado. No site real, ele vai para o WhatsApp da administração.";
+  ok.hidden = false;
+});
+</script>
+</body>
+</html>
