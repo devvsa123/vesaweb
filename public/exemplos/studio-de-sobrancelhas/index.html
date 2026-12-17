@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Olhar · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para salão de beleza: serviços com preços, galeria de trabalhos, depoimentos e agendamento pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#fdf7f8;--alt:#f8e9ee;--card:#fff;--ink:#2b1520;--mute:#6e5260;--line:#efdbe2;--main:#a23a6b;--on:#fff;--acc:#c98a4b;--font:"DM Sans";--head:"Playfair Display";--rc:22px;--foot:#22101a}
+h1 em,h2 em{font-style:italic;color:var(--main)}
+h1,h2{font-weight:700}
+.hero svg{border-radius:200px 200px 24px 24px;background:var(--alt)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px;margin-top:24px}
+@media(max-width:760px){.menu{grid-template-columns:minmax(0,1fr)}}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.svc h3{margin:0;font-family:"DM Sans",sans-serif;font-size:18px}
+.svc b{color:var(--main);font-size:18px}
+.svc p{grid-column:1/-1;margin:0;color:var(--mute);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;background:var(--alt);position:relative}
+.gal svg{display:block;width:100%;height:auto}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+@media(max-width:860px){.quotes{grid-template-columns:minmax(0,1fr)}}
+blockquote p{font-family:"Playfair Display",serif;font-style:italic}
+.hours{display:grid;gap:6px;margin:16px 0 24px;max-width:360px}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Studio e dados fictícios.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="font-family:'Playfair Display',serif;font-style:italic;color:var(--main)">Studio Olhar</a>
+  <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#depoimentos">Depoimentos</a><a href="#visite">Endereço</a></nav>
+  <a class="btn main" href="#agendar">Agendar</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Design de sobrancelhas e cílios</span>
+    <h1>Sobrancelhas que <em>combinam</em> com o seu rosto.</h1>
+    <p class="lead mute">Mapeamento facial, henna, micropigmentação fio a fio e lash lifting. Atendimento só com hora marcada, sem espera.</p>
+    <div class="acts"><a class="btn main" href="#agendar">Agendar pelo WhatsApp</a><a class="btn ghost" href="#servicos">Ver preços</a></div>
+  </div>
+  <svg viewBox="0 0 400 420" role="img" aria-label="Ilustração de um rosto com sobrancelhas bem desenhadas">
+    <rect width="400" height="420" fill="#f8e9ee"/>
+    <ellipse cx="200" cy="230" rx="120" ry="150" fill="#f1c9a5"/>
+    <path d="M80 200c-10-120 250-130 240 0-30-70-210-70-240 0z" fill="#5a2e1b"/>
+    <path d="M118 200c18-16 46-18 70-8M212 192c24-10 52-8 70 8" stroke="#4a2414" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <g fill="#2b1520"><ellipse cx="152" cy="226" rx="16" ry="8"/><ellipse cx="248" cy="226" rx="16" ry="8"/></g>
+    <path d="M136 220c8-6 24-8 32 0M232 220c8-8 24-6 32 0" stroke="#2b1520" stroke-width="3" fill="none"/>
+    <path d="M200 240v40l-10 6" stroke="#d9a580" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M172 316c16 10 40 10 56 0" stroke="#a23a6b" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <g fill="#c98a4b"><circle cx="330" cy="80" r="6"/><circle cx="350" cy="110" r="4"/><circle cx="60" cy="350" r="5"/></g>
+  </svg>
+</div></section>
+
+<section class="band alt" id="servicos"><div class="wrap">
+  <h2>Serviços e <em>preços</em></h2>
+  <div class="menu">
+    <div class="svc"><h3>Design de sobrancelhas</h3><b>R$ 45</b><p>Mapeamento facial e modelagem com pinça. 40 min.</p></div>
+    <div class="svc"><h3>Design com henna</h3><b>R$ 65</b><p>Preenche falhas e dura de 7 a 15 dias. 50 min.</p></div>
+    <div class="svc"><h3>Brow lamination</h3><b>R$ 140</b><p>Fios alinhados e efeito cheio por até 6 semanas. 1h.</p></div>
+    <div class="svc"><h3>Micropigmentação fio a fio</h3><b>R$ 590</b><p>Resultado natural, com retoque em 30 dias incluso. 2h.</p></div>
+    <div class="svc"><h3>Lash lifting</h3><b>R$ 120</b><p>Curvatura dos cílios naturais por até 2 meses. 1h.</p></div>
+    <div class="svc"><h3>Buço com linha</h3><b>R$ 20</b><p>Rápido e com menos irritação na pele. 10 min.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="trabalhos"><div class="wrap">
+  <h2>Trabalhos <em>recentes</em></h2>
+  <p class="mute">No site real, aqui entram as fotos de antes e depois das clientes.</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band alt" id="depoimentos"><div class="wrap">
+  <h2>O que dizem as <em>clientes</em></h2>
+  <div class="quotes">
+    <blockquote><p>“Finalmente uma sobrancelha que parece minha, só que melhor.”</p><footer>Cliente fictícia · Camila</footer></blockquote>
+    <blockquote><p>“Fiz a micropigmentação e ninguém percebe que não é natural.”</p><footer>Cliente fictícia · Renata</footer></blockquote>
+    <blockquote><p>“Pontual, caprichosa e o studio é um charme.”</p><footer>Cliente fictícia · Bianca</footer></blockquote>
+  </div>
+</div></section>
+
+<section class="band" id="visite"><div class="wrap split">
+  <div>
+    <h2>Onde fica</h2>
+    <p class="mute">Rua das Acácias, 45, sala 302 · bairro fictício</p>
+    <div class="hours"><div><span>Terça a sexta</span><b>9h às 19h</b></div><div><span>Sábado</span><b>8h às 15h</b></div><div><span>Domingo e segunda</span><span class="mute">Fechado</span></div></div>
+  </div>
+  <div class="card" id="agendar" style="text-align:center">
+    <h3 style="font-family:'Playfair Display',serif;font-size:28px">Reserve o seu horário</h3>
+    <p style="margin-bottom:18px">Mande uma mensagem com o serviço e o dia que prefere. Respondemos rapidinho.</p>
+    <a class="btn main" href="#agendar" title="No site real, este botão abre o WhatsApp do studio">Agendar pelo WhatsApp</a>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Studio Olhar · negócio fictício</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const tons = [["#f1c9a5","#5a2e1b","Henna"],["#e8b994","#2b1a12","Fio a fio"],["#c99a76","#1d1d1d","Lamination"],["#f3d2b6","#7a4a2a","Design"]];
+document.getElementById("gal").innerHTML = tons.map(([pele, fio, n]) => `
+  <figure><svg viewBox="0 0 200 200" role="img" aria-label="Ilustração de sobrancelha: ${n}"><rect width="200" height="200" fill="${pele}"/>
+  <path d="M30 100c30-34 100-40 140-6" stroke="${fio}" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M60 140c20-12 60-12 80 0" stroke="#2b1520" stroke-width="5" fill="none"/></svg><figcaption>${n}</figcaption></figure>`).join("");
+</script>
+</body>
+</html>

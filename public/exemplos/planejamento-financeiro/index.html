@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumo Planejamento Financeiro · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para consultoria financeira: serviços, como funciona, simulador e contato com o especialista.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#f7f8fb;--alt:#eaf0f8;--card:#fff;--ink:#0e1b2e;--mute:#4d5b70;--line:#d9e0ea;--main:#14325c;--on:#fff;--acc:#2fa27a;--font:Inter;--head:"Libre Baskerville";--r:8px;--rc:10px;--foot:#0a1628}
+h1,h2{font-weight:700}
+.hero{background:linear-gradient(160deg,#14325c,#0e2342);color:#fff}.hero p.lead{color:#c9d6ea}.hero .kick{color:#6fd6ad}.hero .btn.main{background:#2fa27a}
+.sim{background:#fff;color:var(--ink);border-radius:14px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.3)}
+.sim h3{font-family:Inter,sans-serif;margin-bottom:14px}
+.sim label{display:grid;gap:6px;font-weight:600;font-size:15px;margin-bottom:14px}
+.sim input[type=range]{width:100%;accent-color:#2fa27a}
+.sim output{font-weight:800}
+.sim .res{background:var(--alt);border-radius:10px;padding:14px;margin-top:6px}
+.sim .res b{display:block;font-size:30px;color:#14325c;line-height:1.1}
+.sim small{color:var(--mute);font-size:13px;display:block;margin-top:8px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:28px 0 0}
+.steps li{counter-increment:s;border-top:3px solid var(--main);padding-top:14px}
+.steps li::before{content:"0" counter(s);font-weight:800;color:var(--acc);display:block;font-size:14px;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.who svg{width:100%;max-width:360px;height:auto;display:block;border-radius:12px}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Empresa e dados fictícios.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="color:var(--main)"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#14325c"/><path d="M7 18l5-5 3 3 6-7" fill="none" stroke="#6fd6ad" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Rumo Finanças</a>
+  <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn main" href="#contato">Agendar conversa</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Planejamento financeiro pessoal</span>
+    <h1>Seu dinheiro com rumo, sem planilha complicada.</h1>
+    <p class="lead">Organizo suas contas, monto um plano para sair das dívidas e começar a investir, e acompanho você mês a mês. Primeira conversa grátis, por vídeo.</p>
+    <div class="acts"><a class="btn main" href="#contato">Agendar conversa grátis</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
+  </div>
+  <div class="sim" aria-label="Simulador de reserva">
+    <h3>Quanto você junta em 2 anos?</h3>
+    <label>Guardando por mês: <output id="vo">R$ 300</output><input type="range" id="v" min="50" max="2000" step="50" value="300"></label>
+    <div class="res">Em 24 meses, a cerca de 0,8% ao mês:<b id="r">R$ 7.900</b></div>
+    <small>Simulação ilustrativa, sem impostos. Não é recomendação de investimento.</small>
+  </div>
+</div></section>
+
+<section class="band" id="servicos"><div class="wrap">
+  <h2>Serviços</h2>
+  <p class="mute">Escolha o que faz sentido para o seu momento.</p>
+  <div class="cards">
+    <div class="card"><div class="ic" aria-hidden="true">🧭</div><h3>Diagnóstico financeiro</h3><p>Raio-x de receitas, gastos e dívidas, com um relatório claro do que mudar primeiro.</p><span class="price">R$ 290, sessão única</span></div>
+    <div class="card"><div class="ic" aria-hidden="true">📉</div><h3>Saída das dívidas</h3><p>Plano de negociação e ordem de pagamento, com acompanhamento por 3 meses.</p><span class="price">3x de R$ 190</span></div>
+    <div class="card"><div class="ic" aria-hidden="true">🌱</div><h3>Primeiros investimentos</h3><p>Reserva de emergência e objetivos de médio prazo, explicados sem jargão.</p><span class="price">R$ 350, 2 sessões</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="como"><div class="wrap">
+  <h2>Como funciona</h2>
+  <ol class="steps">
+    <li><h3>Conversa grátis</h3><p>30 minutos por vídeo para entender o seu momento.</p></li>
+    <li><h3>Diagnóstico</h3><p>Você me envia extratos e eu monto o raio-x.</p></li>
+    <li><h3>Plano</h3><p>Metas, prazos e passos práticos para cada mês.</p></li>
+    <li><h3>Acompanhamento</h3><p>Revisões mensais pelo WhatsApp ou por vídeo.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="sobre"><div class="wrap split who">
+  <svg viewBox="0 0 360 300" role="img" aria-label="Ilustração de uma consultora em frente a um gráfico em alta">
+    <rect width="360" height="300" fill="#eaf0f8"/><path d="M30 240l70-50 50 30 80-90 100-60" fill="none" stroke="#2fa27a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="150" cy="150" r="40" fill="#14325c"/><circle cx="150" cy="140" r="22" fill="#f1c9a5"/><path d="M128 136c0-18 44-18 44 0v-6c0-14-44-14-44 0z" fill="#3b2a20"/><rect x="100" y="190" width="100" height="110" rx="40" fill="#14325c"/>
+  </svg>
+  <div>
+    <h2>Prazer, Helena</h2>
+    <p class="mute">Planejadora financeira há 10 anos (personagem fictícia). Já ajudei mais de 400 famílias a organizar as contas e sair do vermelho, sem cortar tudo o que dá prazer.</p>
+    <ul class="list"><li>Atendimento 100% online</li><li>Sem vender produto de banco</li><li>Sigilo total dos seus dados</li></ul>
+  </div>
+</div></section>
+
+<section class="band alt" id="duvidas"><div class="wrap" style="max-width:820px">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Preciso ter dinheiro para investir?</summary><p class="mute">Não. A maioria dos clientes começa organizando as contas e só depois passa a investir.</p></details>
+  <details><summary>Você vende investimentos?</summary><p class="mute">Não. O trabalho é independente: você decide onde aplicar, com orientação.</p></details>
+  <details><summary>Como é o pagamento?</summary><p class="mute">Pix ou cartão, com parcelamento nos planos com acompanhamento.</p></details>
+</div></section>
+
+<section class="band cta" id="contato"><div class="wrap">
+  <h2>Vamos colocar suas finanças em ordem?</h2>
+  <p>A primeira conversa é grátis e sem compromisso.</p>
+  <a class="btn" href="#contato" title="No site real, este botão abre o WhatsApp">Chamar no WhatsApp</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Rumo Planejamento Financeiro · empresa fictícia</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const v = document.getElementById("v"), fmt = n => "R$ " + Math.round(n).toLocaleString("pt-BR");
+function calc(){ const m = +v.value, i = .008, t = m * ((1 + i) ** 24 - 1) / i;
+  document.getElementById("vo").textContent = fmt(m); document.getElementById("r").textContent = fmt(Math.round(t / 100) * 100); }
+v.addEventListener("input", calc); calc();
+</script>
+</body>
+</html>

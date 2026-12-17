@@ -94,6 +94,9 @@ nav .btn{min-height:42px}
 .ex .cap{padding:14px 16px}
 .ex .cap h3{font-size:18px;margin:0 0 4px}
 .ex .cap p{margin:0;color:var(--mute);font-size:15px}
+.ex .ver{display:inline-block;margin-top:10px;font-weight:800;color:var(--blue);text-decoration:none}
+.ex .ver:hover{text-decoration:underline}
+.ex:has(.ver){border-color:var(--blue)}
 .small{font-size:14px;color:var(--mute);margin-top:14px}
 
 /* planos */
@@ -334,12 +337,12 @@ const cfg = {
   ramos: ["Condomínio","Finanças e contabilidade","Saúde e bem-estar","Beleza e estética","Restaurante, bar ou delivery","Loja ou comércio","Advocacia ou consultoria","Educação e cursos","Construção e reformas","Eventos e casamentos","Outro"],
   recursos: ["Botão de WhatsApp","Formulário de contato","Mapa e endereço","Galeria de fotos","Lista de serviços com preços","Agendamento","Depoimentos de clientes","Área restrita (clientes ou moradores)","Blog ou notícias"],
   exemplos: [
-    {t:"Condomínios", d:"Mural de avisos, documentos e reserva de áreas comuns.", n:"Residencial Jardim das Flores", c:"#1d6b4f"},
-    {t:"Finanças e consultorias", d:"Serviços, diagnóstico e contato direto com o especialista.", n:"Planejamento financeiro", c:"#14325c"},
-    {t:"Saúde e bem-estar", d:"Especialidades, convênios e agendamento online.", n:"Clínica de fisioterapia", c:"#1f8a8a"},
-    {t:"Beleza e estética", d:"Serviços com preços, fotos dos trabalhos e agenda.", n:"Studio de sobrancelhas", c:"#a23a6b"},
-    {t:"Restaurantes e delivery", d:"Cardápio, horários e pedido pelo WhatsApp.", n:"Cantina da Nonna", c:"#b33a1f"},
-    {t:"Profissionais liberais", d:"Apresentação, áreas de atuação e contato.", n:"Escritório de advocacia", c:"#3a3a48"}
+    {t:"Condomínios", d:"Mural de avisos, documentos e reserva de áreas comuns.", n:"Residencial Jardim das Flores", c:"#1d6b4f", u:"/exemplos/residencial-jardim-das-flores/"},
+    {t:"Finanças e consultorias", d:"Serviços, diagnóstico e contato direto com o especialista.", n:"Planejamento financeiro", c:"#14325c", u:"/exemplos/planejamento-financeiro/"},
+    {t:"Saúde e bem-estar", d:"Especialidades, convênios e agendamento online.", n:"Clínica de fisioterapia", c:"#1f8a8a", u:"/exemplos/clinica-de-fisioterapia/"},
+    {t:"Beleza e estética", d:"Serviços com preços, fotos dos trabalhos e agenda.", n:"Studio de sobrancelhas", c:"#a23a6b", u:"/exemplos/studio-de-sobrancelhas/"},
+    {t:"Restaurantes e delivery", d:"Cardápio, horários e pedido pelo WhatsApp.", n:"Cantina da Nonna", c:"#b33a1f", u:"/exemplos/cantina-da-nonna/"},
+    {t:"Profissionais liberais", d:"Apresentação, áreas de atuação e contato.", n:"Escritório de advocacia", c:"#3a3a48", u:"/exemplos/escritorio-de-advocacia/"}
   ],
   planos: [
     {nome:"Essencial", preco:39, sub:"Uma página com o essencial.", itens:["1 página com seções","Botão de WhatsApp","Mapa e contatos","1 atualização por mês"]},
@@ -354,7 +357,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 $("galeria").innerHTML = cfg.exemplos.map(e => `
   <article class="ex">
     <div class="scr" style="background:linear-gradient(135deg,${e.c},${e.c}cc)"><small>${esc(e.t)}</small><b>${esc(e.n)}</b></div>
-    <div class="cap"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div>
+    <div class="cap"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p>${e.u ? `<a class="ver" href="${esc(e.u)}" target="_blank" rel="noopener">Ver site de exemplo <span aria-hidden="true">→</span></a>` : ""}</div>
   </article>`).join("");
 
 $("planosGrid").innerHTML = cfg.planos.map(p => `

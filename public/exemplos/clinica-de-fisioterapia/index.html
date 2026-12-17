@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movimento Fisioterapia · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para clínica de saúde: especialidades, convênios, equipe e agendamento online.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#f6fbfb;--alt:#e2f3f2;--card:#fff;--ink:#102b2b;--mute:#4b6464;--line:#d3e6e5;--main:#1f8a8a;--on:#fff;--acc:#f07b54;--font:Nunito;--head:Nunito;--rc:20px;--foot:#0d2626}
+.hero{background:var(--alt)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700}
+.agenda{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.agenda h3{margin-bottom:12px}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.days button,.slots button{font:inherit;font-weight:800;border:1.5px solid var(--line);background:#fff;border-radius:12px;min-height:56px;cursor:pointer;color:var(--ink)}
+.days button small{display:block;font-weight:600;color:var(--mute);font-size:12px}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.slots button{min-height:44px}
+.slots button:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.days button[aria-pressed=true],.slots button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:#fff}
+.days button[aria-pressed=true] small{color:#d7f0ef}
+.agenda .ok{margin:14px 0 0;font-weight:700;color:var(--main)}
+.team{--cols:3}
+.team .card{text-align:center}
+.team svg{width:96px;height:96px;margin:0 auto 12px;display:block}
+.logos{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.logos span{border:1.5px dashed var(--line);border-radius:12px;padding:12px 20px;font-weight:800;color:var(--mute);background:#fff}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Clínica e dados fictícios.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="color:var(--main)"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#1f8a8a"/><circle cx="15" cy="9" r="3" fill="#fff"/><path d="M9 23l4-8 4 3 4-4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Movimento</a>
+  <nav aria-label="Seções"><a href="#especialidades">Especialidades</a><a href="#equipe">Equipe</a><a href="#convenios">Convênios</a><a href="#agendar">Agendar</a></nav>
+  <a class="btn main" href="#agendar">Agendar consulta</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Fisioterapia e pilates clínico</span>
+    <h1>Volte a se mexer sem dor.</h1>
+    <p class="lead mute">Avaliação completa, tratamento individual e sessões de 50 minutos com o mesmo fisioterapeuta do começo ao fim.</p>
+    <div class="acts"><a class="btn main" href="#agendar">Agendar avaliação</a><a class="btn ghost" href="#especialidades">Especialidades</a></div>
+    <div class="chips"><span>⭐ 4,9 no Google</span><span>🅿️ Estacionamento</span><span>♿ Acessível</span></div>
+  </div>
+  <svg viewBox="0 0 400 320" role="img" aria-label="Ilustração de uma pessoa alongando sobre uma bola de pilates">
+    <circle cx="200" cy="170" r="140" fill="#fff"/>
+    <circle cx="210" cy="230" r="58" fill="#f07b54"/>
+    <path d="M150 196c30-40 90-60 140-40" stroke="#1f8a8a" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="128" cy="210" r="20" fill="#f1c9a5"/>
+    <path d="M290 156l40-40M150 196l-30 60M200 172l-10 110" stroke="#1f8a8a" stroke-width="16" stroke-linecap="round"/>
+    <rect x="60" y="282" width="280" height="10" rx="5" fill="#bfe1df"/>
+  </svg>
+</div></section>
+
+<section class="band" id="especialidades"><div class="wrap">
+  <h2>Especialidades</h2>
+  <div class="cards">
+    <div class="card"><div class="ic" aria-hidden="true">🦴</div><h3>Ortopedia</h3><p>Coluna, joelho, ombro e recuperação depois de cirurgia.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🏃</div><h3>Esportiva</h3><p>Lesões de corrida, futebol e academia, com volta segura ao treino.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🧘</div><h3>Pilates clínico</h3><p>Turmas de até 3 alunos, para postura, força e dor crônica.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">👵</div><h3>Geriatria</h3><p>Equilíbrio, prevenção de quedas e autonomia no dia a dia.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🤰</div><h3>Saúde da mulher</h3><p>Gestação, pós-parto e fortalecimento do assoalho pélvico.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🏠</div><h3>Atendimento em casa</h3><p>Para quem tem dificuldade de se deslocar até a clínica.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="agendar"><div class="wrap split">
+  <div>
+    <h2>Agende sua avaliação</h2>
+    <p class="mute">Escolha o dia e o horário. A recepção confirma pelo WhatsApp e envia o endereço com o mapa.</p>
+    <ul class="list"><li>Avaliação particular: R$ 120</li><li>Pelo convênio: sem custo adicional</li><li>Traga exames e o pedido médico, se tiver</li></ul>
+  </div>
+  <div class="agenda">
+    <h3>Próximos dias</h3>
+    <div class="days" id="days" role="group" aria-label="Dia"></div>
+    <div class="slots" id="slots" role="group" aria-label="Horário"></div>
+    <p class="ok" id="ok" role="status"></p>
+  </div>
+</div></section>
+
+<section class="band team" id="equipe"><div class="wrap">
+  <h2>Equipe</h2>
+  <div class="cards">
+    <div class="card"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="48" fill="#e2f3f2"/><circle cx="48" cy="40" r="18" fill="#f1c9a5"/><path d="M30 38c0-22 36-22 36 0" fill="#3b2a20"/><path d="M18 90c4-22 56-22 60 0" fill="#1f8a8a"/></svg><h3>Dra. Ana Lima</h3><p>Ortopedia e esportiva</p></div>
+    <div class="card"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="48" fill="#e2f3f2"/><circle cx="48" cy="40" r="18" fill="#c99a76"/><path d="M31 34c2-16 32-16 34 0" fill="#1d1d1d"/><path d="M18 90c4-22 56-22 60 0" fill="#1f8a8a"/></svg><h3>Dr. Paulo Reis</h3><p>Pilates clínico e coluna</p></div>
+    <div class="card"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="48" fill="#e2f3f2"/><circle cx="48" cy="40" r="18" fill="#e8b994"/><path d="M28 44c-2-28 42-28 40 0l-4-8c-8-6-24-6-32 0z" fill="#8a4b1f"/><path d="M18 90c4-22 56-22 60 0" fill="#1f8a8a"/></svg><h3>Dra. Júlia Costa</h3><p>Saúde da mulher e geriatria</p></div>
+  </div>
+  <p class="mute" style="margin-top:14px;font-size:14px">Profissionais fictícios.</p>
+</div></section>
+
+<section class="band alt" id="convenios"><div class="wrap">
+  <h2>Convênios aceitos</h2>
+  <p class="mute">No site real, aqui entram os logos dos convênios da clínica.</p>
+  <div class="logos"><span>Convênio A</span><span>Convênio B</span><span>Convênio C</span><span>Convênio D</span><span>Particular</span></div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Dor não precisa ser rotina.</h2>
+  <p>Marque sua avaliação e saia com um plano de tratamento.</p>
+  <a class="btn" href="#agendar">Agendar agora</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Movimento Fisioterapia · clínica fictícia</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const days = document.getElementById("days"), slots = document.getElementById("slots"), ok = document.getElementById("ok");
+const nomes = ["dom","seg","ter","qua","qui","sex","sáb"], horas = ["08:00","09:00","10:00","11:00","14:00","15:00","16:00","17:00"];
+let dia = null, d = new Date(), lista = [];
+while (lista.length < 5) { d.setDate(d.getDate() + 1); if (d.getDay() && d.getDay() < 6) lista.push(new Date(d)); }
+days.innerHTML = lista.map((x, i) => `<button type="button" aria-pressed="false" data-i="${i}">${x.getDate()}<small>${nomes[x.getDay()]}</small></button>`).join("");
+function pick(group, btn){ group.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === btn)); }
+days.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; pick(days, b); dia = lista[b.dataset.i]; ok.textContent = "";
+  slots.innerHTML = horas.map((h, j) => `<button type="button" aria-pressed="false" ${(j * 3 + +b.dataset.i) % 4 === 0 ? "disabled" : ""}>${h}</button>`).join(""); });
+slots.addEventListener("click", e => { const b = e.target.closest("button"); if (!b || b.disabled) return; pick(slots, b);
+  ok.textContent = `Horário escolhido: ${dia.toLocaleDateString("pt-BR")} às ${b.textContent}. No site real, o pedido vai para o WhatsApp da clínica.`; });
+days.querySelector("button").click();
+</script>
+</body>
+</html>
