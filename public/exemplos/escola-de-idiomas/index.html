@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponte Idiomas · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para escola e cursos: cursos, teste de nível, turmas com vagas, professores e matrícula.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#f7f7ff;--alt:#ebeafe;--card:#fff;--ink:#16163a;--mute:#55557a;--line:#dddcf3;--main:#4b3fd1;--on:#fff;--acc:#ff8a3d;--font:Lexend;--head:Lexend;--rc:20px;--foot:#12122e}
+body{font-size:16px}
+.hero{background:var(--main);color:#fff}.hero p.lead{color:#dcd9ff}.hero .kick{color:#ffc29b}.hero .btn.main{background:var(--acc);color:#16163a}
+.quiz{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(10,8,60,.35)}
+.quiz h3{margin-bottom:4px}.quiz .q{font-weight:600;margin:14px 0 10px}
+.quiz .opts{display:grid;gap:8px}
+.quiz .opts button{font:inherit;text-align:left;min-height:46px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.quiz .opts button:hover{border-color:var(--main)}
+.quiz .bar{height:6px;background:var(--alt);border-radius:3px;margin-top:14px;overflow:hidden}.quiz .bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.quiz .res b{display:block;font-size:34px;color:var(--main);margin:6px 0}
+table{width:100%;border-collapse:collapse;margin-top:22px;background:#fff;border-radius:16px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:var(--alt);font-weight:800}
+.vag{font-weight:800;border-radius:999px;padding:3px 10px;font-size:13px;background:#dff5e6;color:#17663a;white-space:nowrap}
+.vag.low{background:#ffe6d4;color:#8a3d00}
+.tw{overflow-x:auto}
+@media(max-width:640px){th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Escola e dados fictícios.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="color:var(--main)"><svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true"><path d="M2 20c6-16 22-16 28 0" stroke="#4b3fd1" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M2 20h28" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round"/></svg>Ponte Idiomas</a>
+  <nav aria-label="Seções"><a href="#cursos">Cursos</a><a href="#turmas">Turmas</a><a href="#depoimentos">Alunos</a></nav>
+  <a class="btn main" href="#turmas">Matricule-se</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Inglês e espanhol para adultos</span>
+    <h1>Fale com confiança em 12 meses.</h1>
+    <p class="lead">Turmas de até 6 alunos, aulas presenciais ou ao vivo online e foco em conversação desde a primeira semana.</p>
+    <div class="acts"><a class="btn main" href="#turmas">Ver turmas com vaga</a><a class="btn ghost" href="#cursos">Conhecer os cursos</a></div>
+  </div>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="cursos"><div class="wrap">
+  <h2>Cursos</h2>
+  <div class="cards">
+    <div class="card"><div class="ic" aria-hidden="true">🇬🇧</div><h3>Inglês regular</h3><p>Do básico ao avançado, 2 aulas por semana.</p><span class="price">R$ 289/mês</span></div>
+    <div class="card"><div class="ic" aria-hidden="true">🇪🇸</div><h3>Espanhol regular</h3><p>Conversação, gramática e cultura latino-americana.</p><span class="price">R$ 259/mês</span></div>
+    <div class="card"><div class="ic" aria-hidden="true">💼</div><h3>Inglês para o trabalho</h3><p>Reuniões, e-mails e entrevistas, em 6 meses.</p><span class="price">R$ 349/mês</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="turmas"><div class="wrap">
+  <h2>Turmas com vaga para janeiro</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Curso</th><th>Horário</th><th>Formato</th><th>Vagas</th></tr></thead>
+    <tbody>
+      <tr><td>Inglês básico 1</td><td>Seg e qua, 19h</td><td>Presencial</td><td><span class="vag">4 vagas</span></td></tr>
+      <tr><td>Inglês intermediário</td><td>Ter e qui, 7h30</td><td>Online</td><td><span class="vag low">1 vaga</span></td></tr>
+      <tr><td>Espanhol básico</td><td>Sábado, 9h</td><td>Presencial</td><td><span class="vag">5 vagas</span></td></tr>
+      <tr><td>Inglês para o trabalho</td><td>Ter e qui, 20h</td><td>Online</td><td><span class="vag low">2 vagas</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="acts"><a class="btn main" href="#turmas" title="No site real, abre o WhatsApp da escola">Reservar minha vaga</a></div>
+</div></section>
+
+<section class="band" id="depoimentos"><div class="wrap">
+  <h2>Quem estuda aqui</h2>
+  <div class="cards">
+    <blockquote><p>“Passei na entrevista em inglês depois de 8 meses.”</p><footer>Aluno fictício · Diego, analista</footer></blockquote>
+    <blockquote><p>“Turma pequena faz toda a diferença. Todo mundo fala na aula.”</p><footer>Aluna fictícia · Patrícia</footer></blockquote>
+    <blockquote><p>“Viajei para Buenos Aires e consegui me virar sozinha.”</p><footer>Aluna fictícia · Lúcia</footer></blockquote>
+  </div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Primeira aula grátis.</h2>
+  <p>Faça uma aula experimental, sem compromisso, e conheça a turma.</p>
+  <a class="btn" href="#turmas">Agendar aula grátis</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Ponte Idiomas · escola fictícia</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const Q = [
+  ["Complete: “I ___ from Brazil.”", ["am","is","are"], 0],
+  ["“Yesterday I ___ to the beach.”", ["go","went","gone"], 1],
+  ["“If I ___ more time, I would travel.”", ["have","had","will have"], 1]
+];
+const box = document.getElementById("quiz"); let i = 0, pts = 0;
+function step(){
+  if (i === Q.length){ const n = ["Básico 1","Básico 2","Intermediário","Avançado"][pts];
+    box.innerHTML = `<h3>Seu nível estimado</h3><div class="res"><b>${n}</b><p class="mute">No site real, o resultado vai para a secretaria e você recebe a turma indicada pelo WhatsApp.</p></div><button class="btn main" type="button" id="again">Refazer o teste</button>`;
+    document.getElementById("again").onclick = () => { i = 0; pts = 0; step(); }; return; }
+  const [q, ops] = Q[i];
+  box.innerHTML = `<h3>Teste de nível rápido</h3><p class="mute" style="margin:0">Pergunta ${i + 1} de ${Q.length}</p><p class="q">${q}</p><div class="opts">${ops.map((o, k) => `<button type="button" data-k="${k}">${o}</button>`).join("")}</div><div class="bar"><i style="width:${i / Q.length * 100}%"></i></div>`;
+  box.querySelector(".opts").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (+b.dataset.k === Q[i][2]) pts++; i++; step(); };
+}
+step();
+</script>
+</body>
+</html>

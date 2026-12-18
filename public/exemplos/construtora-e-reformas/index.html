@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prumo Reformas · Site de exemplo Vesa Web</title>
+<meta name="description" content="Site de exemplo da Vesa Web para construção e reformas: serviços, obras realizadas, calculadora de orçamento e garantia.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#f5f4f1;--alt:#e9e6df;--card:#fff;--ink:#1d1d1b;--mute:#5b5a55;--line:#d9d5cc;--main:#f2a900;--on:#1d1d1b;--acc:#f2a900;--font:Barlow;--head:"Barlow Condensed";--r:4px;--rc:6px;--foot:#151513}
+h1{font-size:clamp(44px,7vw,84px);text-transform:uppercase;letter-spacing:-.01em}h2{text-transform:uppercase}
+.hero{background:#1d1d1b;color:#fff}.hero p.lead{color:#cfcdc6}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,#f2a900 0 18px,#1d1d1b 18px 36px)}
+.calc{background:#fff;color:var(--ink);border-radius:6px;padding:24px;border-top:6px solid var(--main)}
+.calc h3{font-family:"Barlow Condensed",sans-serif;font-size:28px;text-transform:uppercase}
+.calc label{display:grid;gap:6px;font-weight:600;margin-bottom:14px}
+.calc select,.calc input{font:inherit;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:4px;background:#fff}
+.calc .res{background:var(--alt);border-radius:4px;padding:14px}
+.calc .res b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:36px;line-height:1.1}
+.calc small{color:var(--mute);display:block;margin-top:8px;font-size:13px}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+@media(max-width:860px){.works{grid-template-columns:minmax(0,1fr)}}
+.work{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.work .ba{display:grid;grid-template-columns:1fr 1fr}
+.work .ba svg{display:block;width:100%;height:auto}
+.work .ba span{position:relative}
+.work .ba em{position:absolute;left:8px;top:8px;font-style:normal;font-size:12px;font-weight:800;background:#1d1d1b;color:#fff;padding:2px 8px;border-radius:3px}
+.work div.t{padding:14px 16px}.work p{margin:0;color:var(--mute);font-size:15px}
+.cta .btn{background:#1d1d1b;color:#f2a900}
+</style>
+</head>
+<body>
+<div class="vesa" role="note"><div class="wrap"><span><b>Site de exemplo</b> criado pela Vesa Web. Empresa e obras fictícias.</span><a href="https://vesaweb.com.br/#pedido">Quero um assim para o meu negócio</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="font-family:'Barlow Condensed',sans-serif;font-size:26px;text-transform:uppercase"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#f2a900"/><path d="M14 5v14M9 19h10l-5 5z" stroke="#1d1d1b" stroke-width="2.4" fill="#1d1d1b" stroke-linejoin="round"/></svg>Prumo Reformas</a>
+  <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#garantia">Garantia</a></nav>
+  <a class="btn main" href="#orcamento">Orçamento grátis</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap" id="orcamento">
+  <div>
+    <span class="kick">Reformas residenciais e comerciais</span>
+    <h1>Obra no prazo, sem dor de cabeça.</h1>
+    <p class="lead">Equipe própria, cronograma por escrito e fotos do andamento toda semana pelo WhatsApp. Visita técnica grátis.</p>
+    <div class="acts"><a class="btn main" href="#orcamento">Pedir visita técnica</a><a class="btn ghost" href="#obras">Ver obras</a></div>
+  </div>
+  <div class="calc">
+    <h3>Estimativa rápida</h3>
+    <label>Tipo de reforma<select id="tipo"><option value="900">Banheiro completo</option><option value="1100">Cozinha completa</option><option value="120">Pintura</option><option value="280">Troca de piso</option></select></label>
+    <label>Área em m²<input id="area" type="number" min="1" max="500" value="6" inputmode="numeric"></label>
+    <div class="res">Faixa estimada:<b id="faixa"></b></div>
+    <small>Valores ilustrativos, com material e mão de obra. O orçamento final sai depois da visita.</small>
+  </div>
+</div></section>
+<div class="stripe" aria-hidden="true"></div>
+
+<section class="band" id="servicos"><div class="wrap">
+  <h2>Serviços</h2>
+  <div class="cards" style="--cols:4">
+    <div class="card"><div class="ic" aria-hidden="true">🚿</div><h3>Banheiros</h3><p>Do encanamento ao acabamento, em até 15 dias.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🍳</div><h3>Cozinhas</h3><p>Revestimento, bancadas e instalação de armários.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🎨</div><h3>Pintura</h3><p>Interna e externa, com proteção de móveis e limpeza.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">⚡</div><h3>Elétrica e hidráulica</h3><p>Reparos, quadros novos e laudos técnicos.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="obras"><div class="wrap">
+  <h2>Antes e depois</h2>
+  <p class="mute">No site real, aqui entram as fotos das obras do cliente.</p>
+  <div class="works" id="works"></div>
+</div></section>
+
+<section class="band" id="garantia"><div class="wrap split">
+  <div><h2>Garantia por escrito</h2><p class="mute">Toda obra sai com contrato, cronograma e garantia de 1 ano sobre a mão de obra.</p></div>
+  <ul class="list"><li>Engenheiro responsável com ART</li><li>Pagamento por etapa concluída</li><li>Limpeza da obra inclusa</li><li>Atendimento em toda a região metropolitana</li></ul>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Vamos tirar sua reforma do papel?</h2>
+  <p>Agende a visita técnica e receba o orçamento detalhado em 48 horas.</p>
+  <a class="btn" href="#orcamento">Pedir orçamento</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Prumo Reformas · empresa fictícia</span><span>Site de exemplo feito pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const tipo = document.getElementById("tipo"), area = document.getElementById("area"), fx = document.getElementById("faixa");
+const fmt = n => "R$ " + (Math.round(n / 100) * 100).toLocaleString("pt-BR");
+function calc(){ const a = Math.max(1, +area.value || 1), base = +tipo.value * a; fx.textContent = fmt(base * .85) + " a " + fmt(base * 1.2); }
+tipo.onchange = area.oninput = calc; calc();
+const W = [["Banheiro de 5 m²","Concluído em 12 dias","#8d8a82","#7fb3c8"],["Cozinha americana","Concluída em 20 dias","#9a9488","#e0c48a"],["Sala comercial","Pintura e piso em 8 dias","#86837b","#c9d6c0"]];
+document.getElementById("works").innerHTML = W.map(([t, d, a, b]) => `
+  <article class="work"><div class="ba">
+   <span><em>Antes</em><svg viewBox="0 0 160 140" role="img" aria-label="Antes: ${t}"><rect width="160" height="140" fill="${a}"/><path d="M0 100h160" stroke="#6b675f" stroke-width="4"/><path d="M30 30l20 30M90 20l-10 40M120 50l20 10" stroke="#5b5852" stroke-width="3"/></svg></span>
+   <span><em>Depois</em><svg viewBox="0 0 160 140" role="img" aria-label="Depois: ${t}"><rect width="160" height="140" fill="#f5f4f1"/><rect y="100" width="160" height="40" fill="${b}"/><rect x="30" y="30" width="40" height="50" rx="4" fill="${b}"/><rect x="96" y="40" width="40" height="60" fill="#fff" stroke="#d9d5cc"/></svg></span>
+  </div><div class="t"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
+</script>
+</body>
+</html>
