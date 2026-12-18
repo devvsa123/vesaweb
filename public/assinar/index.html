@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assinar - Vesa Web</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f6);--mute:light-dark(#4a5260,#a9b1bf);--line:light-dark(#dde2ea,#283040);--card:light-dark(#ffffff,#161b24);--blue:#1747d1;--sun:#ffc93c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+header{background:var(--blue);color:#fff;padding:clamp(32px,6vw,64px) max(5vw,16px)}
+header p{color:#dfe7ff;max-width:52ch;margin:0}
+main{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1000px;margin-inline:auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 .4em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+.plan{border:2px solid var(--line);border-radius:16px;padding:22px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.plan.on{border-color:var(--blue);box-shadow:0 12px 30px rgba(23,71,209,.18)}
+.plan h2{margin:0;font-size:22px}
+.price{font-size:40px;font-weight:800;line-height:1}.price small{font-size:16px;color:var(--mute);font-weight:600}
+.plan p{color:var(--mute);margin:0 0 12px;flex:1}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:var(--sun);color:#111418;font-weight:800;text-decoration:none}
+.btn:focus-visible{outline:3px solid #ff5a3c;outline-offset:3px}
+.note{color:var(--mute);font-size:15px;margin-top:22px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Aprovou a prévia? Escolha o plano.</h1>
+  <p>O pagamento é feito no Asaas, por Pix, boleto ou cartão. A cobrança é mensal e você pode cancelar quando quiser.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="grid">
+    <article class="plan" id="Essencial"><h2>Essencial</h2><div class="price">R$ 39<small>/mês</small></div><p>Uma página com o essencial, WhatsApp, mapa e 1 atualização por mês.</p><a class="btn" href="https://www.asaas.com/000/c/u5etpmp18n5b3yr7" target="_blank" rel="noopener">Assinar Essencial</a></article>
+    <article class="plan" id="Profissional"><h2>Profissional</h2><div class="price">R$ 69<small>/mês</small></div><p>Até 5 páginas, formulário, galeria, depoimentos e 2 atualizações por mês.</p><a class="btn" href="https://www.asaas.com/000/c/x2y4wfv92mqysihe" target="_blank" rel="noopener">Assinar Profissional</a></article>
+    <article class="plan" id="Completo"><h2>Completo</h2><div class="price">R$ 119<small>/mês</small></div><p>Páginas sem limite, agendamento ou área restrita e atualizações sem limite.</p><a class="btn" href="https://www.asaas.com/000/c/t4brzmhhgxh71g7s" target="_blank" rel="noopener">Assinar Completo</a></article>
+  </div>
+  <p class="note">Depois do pagamento, colocamos o site no ar no seu endereço e avisamos pelo WhatsApp. Dúvidas? <a href="https://wa.me/5521997968027">Fale com a Vesa Web</a>.</p>
+</div></main>
+<script>
+const p = new URLSearchParams(location.search).get("plano");
+if (p && document.getElementById(p)) document.getElementById(p).classList.add("on");
+</script>
+</body>
+</html>
