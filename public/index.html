@@ -6,6 +6,19 @@
 <title>Vesa Web</title>
 <meta name="claude:search" content="Página de vendas da Vesa Web, que cria sites para pequenos negócios de qualquer ramo e mostra uma prévia grátis antes do pagamento. Tem exemplo de prévia com faixa de preço, passo a passo, galeria de exemplos por ramo, planos de criação com valor único, manutenção mensal opcional, formulário de pedido que abre o WhatsApp e perguntas frequentes. Parecida com uma landing page de agência ou SaaS.">
 <meta name="description" content="Conte sobre o seu negócio e receba uma prévia grátis do seu site em até 48 horas. Só paga se aprovar. Site a partir de R$ 397 em até 12x, manutenção a partir de R$ 19 por mês.">
+<link rel="canonical" href="https://vesaweb.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Vesa Web">
+<meta property="og:url" content="https://vesaweb.com.br/">
+<meta property="og:title" content="Vesa Web · Veja o site do seu negócio pronto antes de pagar">
+<meta property="og:description" content="Prévia grátis em até 48 horas. Só paga se aprovar. Site a partir de R$ 397 em até 12x.">
+<meta property="og:image" content="https://vesaweb.com.br/marca/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1747d1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Vesa Web","url":"https://vesaweb.com.br/","image":"https://vesaweb.com.br/marca/og.png","description":"Criação de sites para pequenos negócios, com prévia grátis antes do pagamento.","telephone":"+55-21-99796-8027","email":"contato@vesaweb.com.br","areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"},"priceRange":"R$ 397 - R$ 897","openingHours":"Mo-Fr 09:00-18:00"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -115,6 +128,17 @@ nav .btn{min-height:42px}
 .plan .parc{font-size:15px;font-weight:600;color:var(--blue)}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
+.lanc{margin:0 0 26px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;border:2px dashed var(--coral);border-radius:16px;padding:16px 20px;background:light-dark(#fff4f1,#2a1712)}
+.lanc b{color:var(--coral)}.lanc p{margin:0;flex:1 1 32ch}
+.cmp{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{font-size:14px;color:var(--mute);font-weight:600}
+.cmp td:first-child{font-weight:800}
+.cmp tr.us td{background:var(--blue2)}
+.cmpw{overflow-x:auto}
+.quem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.quem{grid-template-columns:minmax(0,1fr)}}
+.quem ul{margin:0;padding-left:1.1em}.quem li{margin-bottom:8px}
 h3.mt{margin:48px 0 6px;font-size:clamp(22px,3vw,28px)}
 .cas{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;border-radius:18px;padding:clamp(20px,3vw,32px);background:#f3efe7;color:#2b2a26}
 @media(max-width:900px){.cas{grid-template-columns:minmax(0,1fr)}}
@@ -197,7 +221,7 @@ footer span{flex:1 1 200px}
         <a class="btn pri" href="#pedido">Quero minha prévia grátis</a>
         <a class="btn sec" href="#exemplos">Ver exemplos</a>
       </div>
-      <small>Só paga se aprovar. Site a partir de R$ 397, em até 12x. Manutenção a partir de R$ 19 por mês.</small>
+      <small>Só paga se aprovar. Site a partir de R$ 397, em até 12x. Manutenção a partir de R$ 19 por mês.<br><b style="color:var(--sun)">Lançamento:</b> os 5 primeiros clientes ganham o .com.br do 1º ano e 3 meses de manutenção.</small>
     </div>
 
     <div>
@@ -258,6 +282,7 @@ footer span{flex:1 1 200px}
   <div class="wrap">
     <h2>Planos</h2>
     <p class="lead2">Você paga a criação do site uma vez só, à vista ou em até 12x no cartão. Depois, escolhe como quer manter o site no ar.</p>
+    <div class="lanc" id="lancamento"><p><b>Condição de lançamento para os 5 primeiros clientes:</b> em qualquer plano, o endereço .com.br do 1º ano é por nossa conta e a manutenção é grátis por 3 meses (em vez de 1). Em troca, pedimos só um depoimento sobre o site.</p><a class="btn pri" href="#pedido">Quero uma das vagas</a></div>
     <div class="grid" id="planosGrid"></div>
     <h3 class="mt">Depois que o site estiver no ar</h3>
     <p class="lead2">O primeiro mês de manutenção é por nossa conta. Depois, escolha uma opção. Sem fidelidade: cancele quando quiser.</p>
@@ -274,6 +299,33 @@ footer span{flex:1 1 200px}
         <div><b>Site do Casal</b><span class="price">R$ 297</span><small>Endereço nomes.vesaweb.com.br, ajustes até o grande dia.</small></div>
         <div><b>Site do Casal Premium</b><span class="price">R$ 497</span><small>Endereço próprio (ex.: marinaelucas.com.br), álbum de fotos depois da festa.</small></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="porque" style="padding-top:0">
+  <div class="wrap quem">
+    <div>
+      <h2>Por que a Vesa Web</h2>
+      <p class="lead2">Um site sob medida costuma custar mais de R$ 1.000 com freelancer ou agência, e você só vê o resultado depois de pagar. Fazer sozinho numa plataforma toma o seu tempo e a mensalidade continua. Aqui você vê o site pronto antes.</p>
+      <div class="cmpw"><table class="cmp">
+        <thead><tr><th></th><th>Vê antes de pagar?</th><th>Quanto custa</th><th>Quem faz e atualiza</th></tr></thead>
+        <tbody>
+          <tr><td>Agência ou freelancer</td><td>Não</td><td>Em geral a partir de R$ 1.000</td><td>Eles, cobrando cada alteração</td></tr>
+          <tr><td>Fazer sozinho</td><td>Sim, mas você monta</td><td>Plano mensal da plataforma</td><td>Você</td></tr>
+          <tr class="us"><td>Vesa Web</td><td>Sim, prévia grátis</td><td>A partir de R$ 397, em até 12x</td><td>A gente, pelo WhatsApp</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3 class="mt" style="margin-top:0">Quem faz o seu site</h3>
+      <p class="lead2">A Vesa Web é um estúdio pequeno do Rio de Janeiro. Você fala direto com quem monta o site, pelo WhatsApp, sem robô e sem central de atendimento.</p>
+      <ul>
+        <li>Site rápido, que abre bem no celular e aparece no Google.</li>
+        <li>Seu WhatsApp, endereço e horário sempre à vista.</li>
+        <li>O site e o endereço são seus: se um dia quiser sair, entregamos os arquivos.</li>
+        <li>Atendimento de segunda a sexta, das 9h às 18h.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -339,6 +391,8 @@ footer span{flex:1 1 200px}
     <details><summary>Por que tem uma parte única e outra mensal?</summary><p>A criação do site é um trabalho feito uma vez, então você paga uma vez. Para continuar no ar, todo site precisa de hospedagem e cuidados, e é isso que a mensalidade cobre. Assim você não fica preso a uma assinatura cara.</p></details>
     <details><summary>Qual a diferença entre Hospedagem e Manutenção?</summary><p>Na Hospedagem (R$ 19/mês) o site fica no ar, seguro e com backup; cada alteração custa R$ 30. Na Manutenção (R$ 49/mês) estão incluídas até 3 alterações por mês, como trocar preços, fotos, horários ou textos, e atendimento pelo WhatsApp.</p></details>
     <details><summary>Quem atualiza o site depois?</summary><p>A Vesa Web. Mande o que quer mudar pelo WhatsApp e a gente atualiza.</p></details>
+    <details><summary>O site aparece no Google?</summary><p>Sim. Entregamos o site pronto para o Google encontrar, com título, descrição e endereço certos, e ajudamos a ligar o site ao seu perfil do Google Maps. A posição na busca depende de cada ramo e região, então não prometemos primeiro lugar.</p></details>
+    <details><summary>Como funciona a condição de lançamento?</summary><p>Os 5 primeiros clientes ganham o endereço .com.br do 1º ano e 3 meses de manutenção grátis, em qualquer plano. Em troca, pedimos um depoimento curto sobre o site. Quando as vagas acabarem, avisamos aqui.</p></details>
     <details><summary>Tem fidelidade?</summary><p>Não. A mensalidade pode ser cancelada quando você quiser. O site fica no ar até o fim do período já pago. Se quiser levar o site para outro lugar, entregamos os arquivos.</p></details>
     <details><summary>E site de casamento, tem mensalidade?</summary><p>Não. O casal paga uma vez e o site fica no ar até 6 meses depois do casamento. Se quiser manter por mais tempo, custa R$ 19 por mês.</p></details>
     <details><summary>Quais formas de pagamento?</summary><p>Pix, boleto ou cartão de crédito em até 12x na criação. A mensalidade é cobrada automaticamente todo mês.</p></details>
@@ -358,6 +412,7 @@ footer span{flex:1 1 200px}
     <a class="logo" href="#topo">Vesa Web</a>
     <span>Sites para pequenos negócios.</span>
     <span>WhatsApp (21) 99796-8027</span>
+    <span><a href="mailto:contato@vesaweb.com.br">contato@vesaweb.com.br</a></span>
   </div>
 </footer>
 
