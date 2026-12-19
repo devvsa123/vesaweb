@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vesa Web · plano</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#1747d1}
+body{display:grid;place-items:center;font-family:Figtree,system-ui,sans-serif;color:#fff}
+.card{width:min(84vh,84vw);aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;gap:2.2vh;box-sizing:border-box;padding:6vh 7vh}
+.top{display:flex;align-items:center;gap:1.6vh;font-weight:800;font-size:3.4vh}
+.top svg{width:5vh;height:5vh}
+h1{margin:0;font-size:9vh;line-height:1;font-weight:800}
+.price{font-size:12vh;font-weight:800;color:#ffc93c;line-height:1}
+.price small{font-size:4vh;color:#fff;font-weight:600}
+ul{margin:0;padding:0;list-style:none;font-size:3.6vh;line-height:1.5;font-weight:600}
+li::before{content:"✓ ";color:#ffc93c}
+.foot{font-size:2.8vh;color:#c5d3ff}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="top"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#ffc93c"/><rect x="6" y="8" width="22" height="18" rx="3" fill="#fff"/><rect x="6" y="8" width="22" height="5" rx="2" fill="#0b2a7a"/><rect x="9" y="16" width="9" height="3" rx="1.5" fill="#1747d1"/><rect x="9" y="21" width="14" height="2" rx="1" fill="#1747d1"/></svg>Vesa Web</div>
+<h1 id="n"></h1>
+<div class="price">R$ <span id="p"></span><small>/mês</small></div>
+<ul id="i"></ul>
+<div class="foot">Prévia grátis em até 48h · sem fidelidade</div>
+</div>
+<script>
+const P={
+essencial:["Essencial",59,["1 página com seções","Botão de WhatsApp","Mapa e contatos","1 atualização por mês"]],
+profissional:["Profissional",89,["Até 5 páginas","Formulário de contato","Galeria e depoimentos","2 atualizações por mês"]],
+completo:["Completo",129,["Páginas sem limite","Agendamento ou área restrita","Blog ou notícias","Atualizações sem limite"]]};
+const k=new URLSearchParams(location.search).get("p")||"essencial", d=P[k]||P.essencial;
+n.textContent=d[0]; p.textContent=d[1];
+i.innerHTML=d[2].map(t=>"<li>"+t+"</li>").join("");
+</script>
+</body>
+</html>
