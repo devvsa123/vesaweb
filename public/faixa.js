@@ -4,9 +4,9 @@
    data-plano: Essencial, Profissional ou Completo. */
 (() => {
   const PLANOS = {
-    Essencial:    { preco: 39,  link: "https://www.asaas.com/000/c/u5etpmp18n5b3yr7" },
-    Profissional: { preco: 69,  link: "https://www.asaas.com/000/c/x2y4wfv92mqysihe" },
-    Completo:     { preco: 119, link: "https://www.asaas.com/000/c/t4brzmhhgxh71g7s" }
+    Essencial:    { preco: 59,  link: "https://www.asaas.com/000/c/u5etpmp18n5b3yr7" },
+    Profissional: { preco: 89,  link: "https://www.asaas.com/000/c/x2y4wfv92mqysihe" },
+    Completo:     { preco: 129, link: "https://www.asaas.com/000/c/t4brzmhhgxh71g7s" }
   };
   const tag = document.currentScript;
   const nome = (tag && tag.dataset.plano) in PLANOS ? tag.dataset.plano : "Profissional";
