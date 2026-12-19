@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vesa Web</title>
-<meta name="claude:search" content="Página de vendas da Vesa Web, que cria sites para pequenos negócios de qualquer ramo e mostra uma prévia grátis antes do pagamento. Tem exemplo de prévia com faixa de preço, passo a passo, galeria de exemplos por ramo, planos mensais, formulário de pedido que abre o WhatsApp e perguntas frequentes. Parecida com uma landing page de agência ou SaaS.">
-<meta name="description" content="Conte sobre o seu negócio e receba uma prévia grátis do seu site em até 48 horas. Só paga se aprovar. A partir de R$ 59 por mês, sem fidelidade.">
+<meta name="claude:search" content="Página de vendas da Vesa Web, que cria sites para pequenos negócios de qualquer ramo e mostra uma prévia grátis antes do pagamento. Tem exemplo de prévia com faixa de preço, passo a passo, galeria de exemplos por ramo, planos de criação com valor único, manutenção mensal opcional, formulário de pedido que abre o WhatsApp e perguntas frequentes. Parecida com uma landing page de agência ou SaaS.">
+<meta name="description" content="Conte sobre o seu negócio e receba uma prévia grátis do seu site em até 48 horas. Só paga se aprovar. Site a partir de R$ 397 em até 12x, manutenção a partir de R$ 19 por mês.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -112,6 +112,20 @@ nav .btn{min-height:42px}
 .plan li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}
 .plan li::before{content:"";width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/16px no-repeat}
 .plan .btn{width:100%}
+.plan .parc{font-size:15px;font-weight:600;color:var(--blue)}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
+h3.mt{margin:48px 0 6px;font-size:clamp(22px,3vw,28px)}
+.cas{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;border-radius:18px;padding:clamp(20px,3vw,32px);background:#f3efe7;color:#2b2a26}
+@media(max-width:900px){.cas{grid-template-columns:minmax(0,1fr)}}
+.cas .tag{display:inline-block;background:#7d8b6a;color:#fff;font-size:13px;font-weight:800;border-radius:999px;padding:3px 10px}
+.cas h3{font-size:clamp(22px,3vw,28px);margin:10px 0 6px}
+.cas p{margin:0 0 10px;color:#4c4a44}
+.cas .ver{font-weight:800;color:#55643f;text-decoration:none}
+.casp{display:grid;gap:12px}
+.casp>div{background:#fff;border-radius:14px;padding:16px;display:grid;gap:2px}
+.casp .price{font-size:30px;font-weight:800;line-height:1.1}
+.casp small{color:#5d5a52;font-size:14px}
 
 /* formulário */
 .form{background:var(--blue2)}
@@ -183,13 +197,13 @@ footer span{flex:1 1 200px}
         <a class="btn pri" href="#pedido">Quero minha prévia grátis</a>
         <a class="btn sec" href="#exemplos">Ver exemplos</a>
       </div>
-      <small>Só paga se aprovar. Planos a partir de R$ 59 por mês, sem fidelidade.</small>
+      <small>Só paga se aprovar. Site a partir de R$ 397, em até 12x. Manutenção a partir de R$ 19 por mês.</small>
     </div>
 
     <div>
       <div class="mock" role="img" aria-label="Exemplo de prévia de site de uma padaria, com faixa da Vesa Web mostrando o preço e o botão de aprovar">
         <div class="bar"><i></i><i></i><i></i><span>padariatrigobom.vesaweb.com.br</span></div>
-        <div class="strip"><b>Prévia Vesa Web</b> Gostou? Plano Profissional: R$ 89/mês <span>Aprovar site</span></div>
+        <div class="strip"><b>Prévia Vesa Web</b> Gostou? Site Profissional: R$ 597 <span>Aprovar site</span></div>
         <div class="site">
           <div class="txt">
             <em>Padaria artesanal no bairro</em>
@@ -224,9 +238,9 @@ footer span{flex:1 1 200px}
     <h2>Como funciona</h2>
     <ol>
       <li><h3>Conte sobre o negócio</h3><p>Preencha o formulário com o ramo, o que você oferece e o que o site precisa ter.</p></li>
-      <li><h3>Receba a prévia</h3><p>Em até 48 horas você recebe o link do seu site, já montado, com o preço do plano.</p></li>
+      <li><h3>Receba a prévia</h3><p>Em até 48 horas você recebe o link do seu site, já montado, com o preço.</p></li>
       <li><h3>Peça um ajuste</h3><p>Quer mudar texto, cor ou foto? Uma rodada de ajustes está incluída, ainda sem pagar.</p></li>
-      <li><h3>Aprove e assine</h3><p>Gostou? Assine o plano e o site vai para o seu endereço. Não gostou, não paga nada.</p></li>
+      <li><h3>Aprove e pague</h3><p>Gostou? Pague a criação, à vista ou em até 12x, e o site vai para o seu endereço. Não gostou, não paga nada.</p></li>
     </ol>
   </div>
 </section>
@@ -243,9 +257,24 @@ footer span{flex:1 1 200px}
 <section class="band" id="planos" style="padding-top:0">
   <div class="wrap">
     <h2>Planos</h2>
-    <p class="lead2">Sem taxa de criação e sem fidelidade. Hospedagem, cadeado de segurança (HTTPS) e suporte incluídos em todos.</p>
+    <p class="lead2">Você paga a criação do site uma vez só, à vista ou em até 12x no cartão. Depois, escolhe como quer manter o site no ar.</p>
     <div class="grid" id="planosGrid"></div>
-    <p class="small">Endereço próprio, como seunegocio.com.br, é opcional e custa cerca de R$ 40 por ano no Registro.br.</p>
+    <h3 class="mt">Depois que o site estiver no ar</h3>
+    <p class="lead2">O primeiro mês de manutenção é por nossa conta. Depois, escolha uma opção. Sem fidelidade: cancele quando quiser.</p>
+    <div class="grid g2" id="mensalGrid"></div>
+    <p class="small">Pagando 12 meses de uma vez, você paga só 10. Endereço próprio, como seunegocio.com.br, custa cerca de R$ 40 por ano no Registro.br e já vem com o 1º ano pago nos planos Profissional e Completo.</p>
+    <div class="cas" id="casamento">
+      <div>
+        <span class="tag">Casamentos</span>
+        <h3>Site do casal, pago uma vez só</h3>
+        <p>Confirmação de presença, contagem regressiva, mapa da festa e lista de presentes por Pix direto para vocês, sem taxa sobre os presentes. Fica no ar até 6 meses depois do casamento, sem mensalidade.</p>
+        <a class="ver" href="/exemplos/casamento/" target="_blank" rel="noopener">Ver site de casamento de exemplo <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="casp">
+        <div><b>Site do Casal</b><span class="price">R$ 297</span><small>Endereço nomes.vesaweb.com.br, ajustes até o grande dia.</small></div>
+        <div><b>Site do Casal Premium</b><span class="price">R$ 497</span><small>Endereço próprio (ex.: marinaelucas.com.br), álbum de fotos depois da festa.</small></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -307,9 +336,12 @@ footer span{flex:1 1 200px}
     <details><summary>E se eu não gostar?</summary><p>Você pode pedir uma rodada de ajustes. Se mesmo assim não gostar, é só não aprovar: a prévia sai do ar e você não deve nada.</p></details>
     <details><summary>Quanto tempo leva?</summary><p>A prévia fica pronta em até 48 horas depois do pedido. Depois da aprovação e do pagamento, o site vai ao ar no mesmo dia.</p></details>
     <details><summary>Posso usar meu próprio endereço (domínio)?</summary><p>Sim. Se você já tem, a gente aponta para o novo site. Se não tem, ajudamos a registrar um .com.br, que custa cerca de R$ 40 por ano.</p></details>
-    <details><summary>Quem atualiza o site depois?</summary><p>A Vesa Web. Mande o que quer mudar pelo WhatsApp e a gente atualiza, dentro do que o seu plano inclui.</p></details>
-    <details><summary>Tem fidelidade?</summary><p>Não. A assinatura é mensal e você cancela quando quiser. O site fica no ar até o fim do mês já pago.</p></details>
-    <details><summary>Quais formas de pagamento?</summary><p>Pix, boleto e cartão de crédito, com cobrança automática todo mês.</p></details>
+    <details><summary>Por que tem uma parte única e outra mensal?</summary><p>A criação do site é um trabalho feito uma vez, então você paga uma vez. Para continuar no ar, todo site precisa de hospedagem e cuidados, e é isso que a mensalidade cobre. Assim você não fica preso a uma assinatura cara.</p></details>
+    <details><summary>Qual a diferença entre Hospedagem e Manutenção?</summary><p>Na Hospedagem (R$ 19/mês) o site fica no ar, seguro e com backup; cada alteração custa R$ 30. Na Manutenção (R$ 49/mês) estão incluídas até 3 alterações por mês, como trocar preços, fotos, horários ou textos, e atendimento pelo WhatsApp.</p></details>
+    <details><summary>Quem atualiza o site depois?</summary><p>A Vesa Web. Mande o que quer mudar pelo WhatsApp e a gente atualiza.</p></details>
+    <details><summary>Tem fidelidade?</summary><p>Não. A mensalidade pode ser cancelada quando você quiser. O site fica no ar até o fim do período já pago. Se quiser levar o site para outro lugar, entregamos os arquivos.</p></details>
+    <details><summary>E site de casamento, tem mensalidade?</summary><p>Não. O casal paga uma vez e o site fica no ar até 6 meses depois do casamento. Se quiser manter por mais tempo, custa R$ 19 por mês.</p></details>
+    <details><summary>Quais formas de pagamento?</summary><p>Pix, boleto ou cartão de crédito em até 12x na criação. A mensalidade é cobrada automaticamente todo mês.</p></details>
   </div>
 </section>
 
@@ -350,9 +382,13 @@ const cfg = {
     {t:"Academias e personal", d:"Modalidades, grade de aulas por dia e planos.", n:"Força Studio", c:"#2b2f36", u:"/exemplos/academia-e-personal/"}
   ],
   planos: [
-    {nome:"Essencial", preco:59, sub:"Uma página com o essencial.", itens:["1 página com seções","Botão de WhatsApp","Mapa e contatos","1 atualização por mês"]},
-    {nome:"Profissional", preco:89, destaque:"Mais escolhido", sub:"Para quem quer mostrar tudo.", itens:["Até 5 páginas","Formulário de contato","Galeria de fotos e depoimentos","Lista de serviços com preços","2 atualizações por mês"]},
-    {nome:"Completo", preco:129, sub:"Recursos avançados e mais atenção.", itens:["Páginas sem limite","Agendamento ou área restrita","Blog ou notícias","Atualizações sem limite","Atendimento prioritário"]}
+    {nome:"Essencial", preco:397, sub:"Uma página com o essencial.", itens:["1 página com seções","Botão de WhatsApp","Mapa e contatos","Pronto para aparecer no Google"]},
+    {nome:"Profissional", preco:597, destaque:"Mais escolhido", sub:"Para quem quer mostrar tudo.", itens:["Até 5 páginas","Formulário de contato","Galeria de fotos e depoimentos","Lista de serviços com preços","Endereço .com.br com 1º ano pago"]},
+    {nome:"Completo", preco:897, sub:"Recursos avançados.", itens:["Até 10 páginas","Agendamento ou área restrita","Catálogo, cardápio ou blog","Endereço .com.br com 1º ano pago","Atendimento prioritário"]}
+  ],
+  mensal: [
+    {nome:"Hospedagem", preco:19, sub:"Só manter o site no ar.", itens:["Site no ar com cadeado (HTTPS)","Backup e monitoramento","Alterações avulsas por R$ 30 cada"]},
+    {nome:"Manutenção", preco:49, destaque:"Recomendado", sub:"Seu site sempre atualizado.", itens:["Tudo da Hospedagem","Até 3 alterações por mês (preços, fotos, textos, horários)","Atendimento pelo WhatsApp","Relatório de visitas a cada 3 meses"]}
   ]
 };
 
@@ -373,14 +409,24 @@ $("planosGrid").innerHTML = cfg.planos.map(p => `
   <article class="plan${p.destaque ? " top" : ""}">
     ${p.destaque ? `<span class="tag">${esc(p.destaque)}</span>` : ""}
     <h3>${esc(p.nome)}</h3>
-    <div class="price">R$ ${p.preco}<small>/mês</small></div>
+    <div class="price">R$ ${p.preco}<small> à vista</small></div>
+    <div class="parc">ou 12x de R$ ${(p.preco/12).toFixed(2).replace(".",",")}</div>
     <p class="sub">${esc(p.sub)}</p>
     <ul>${p.itens.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
     <a class="btn pri" href="#pedido" data-plano="${esc(p.nome)}">Pedir prévia grátis</a>
   </article>`).join("");
 
+$("mensalGrid").innerHTML = cfg.mensal.map(p => `
+  <article class="plan${p.destaque ? " top" : ""}">
+    ${p.destaque ? `<span class="tag">${esc(p.destaque)}</span>` : ""}
+    <h3>${esc(p.nome)}</h3>
+    <div class="price">R$ ${p.preco}<small>/mês</small></div>
+    <p class="sub">${esc(p.sub)}</p>
+    <ul>${p.itens.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+  </article>`).join("");
+
 $("ramo").insertAdjacentHTML("beforeend", cfg.ramos.map(r => `<option>${esc(r)}</option>`).join(""));
-$("plano").insertAdjacentHTML("beforeend", cfg.planos.map(p => `<option>${esc(p.nome)} (R$ ${p.preco}/mês)</option>`).join(""));
+$("plano").insertAdjacentHTML("beforeend", cfg.planos.map(p => `<option>${esc(p.nome)} (R$ ${p.preco})</option>`).join("") + `<option>Site de casamento</option>`);
 $("recursos").innerHTML = cfg.recursos.map((r,i) => `<label><input type="checkbox" name="rec" value="${esc(r)}" id="rec${i}">${esc(r)}</label>`).join("");
 
 document.addEventListener("click", ev => {
