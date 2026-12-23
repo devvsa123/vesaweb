@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Lu Menezes · Prévia do site</title>
+<meta name="description" content="Prévia do site de Studio Lu Menezes, feita pela Vesa Web.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/exemplos/base.css">
+<style>
+:root{--bg:#0f1012;--alt:#17191d;--card:#1c1f24;--ink:#f2f3f5;--mute:#a3a8b3;--line:#2b2f36;--main:#c6f432;--on:#0f1012;--acc:#c6f432;--font:Archivo;--head:Archivo;--rc:14px;--foot:#08090a}
+h1{font-weight:900;text-transform:uppercase;font-size:clamp(44px,7vw,88px);letter-spacing:-.02em}h2{font-weight:900;text-transform:uppercase}
+h1 span{color:var(--main)}
+header.top{--head-bg:#0f1012}
+.hero svg{max-width:440px;justify-self:end}
+.days{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.days button{font:inherit;font-weight:800;min-height:44px;min-width:58px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.days button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--on)}
+.grade{display:grid;gap:10px}
+.aula{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.aula time{font-weight:900;font-size:20px;color:var(--main)}
+.aula h3{margin:0;font-size:18px}.aula p{margin:0;color:var(--mute);font-size:14px}
+.aula span{font-size:13px;font-weight:800;color:var(--mute);white-space:nowrap}
+@media(max-width:560px){.aula{grid-template-columns:64px minmax(0,1fr)}.aula span{grid-column:2}}
+.plans{--cols:3}.plans .card{display:flex;flex-direction:column}
+.plans .card.top{border:2px solid var(--main)}
+.plans .card b{font-size:40px;font-weight:900;line-height:1;margin:8px 0}
+.plans .card b small{font-size:15px;color:var(--mute);font-weight:600}
+.plans ul{margin:10px 0 18px;padding-left:18px;color:var(--mute);font-size:15px;flex:1}
+.cta h2{color:var(--on)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" style="font-weight:900;text-transform:uppercase"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#c6f432"/><path d="M6 15h18M8 10v10M22 10v10M11 12v6M19 12v6" stroke="#0f1012" stroke-width="2.6" stroke-linecap="round"/></svg>Studio Lu Menezes</a>
+  <nav aria-label="Seções"><a href="#grade">Grade de aulas</a><a href="#planos">Planos</a></nav>
+  <a class="btn main" href="#planos">Aula grátis</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Pilates e funcional em Icaraí</span>
+    <h1>Pilates e <span>funcional</span> em Icaraí.</h1>
+    <p class="lead mute">Aulas em turmas pequenas, com acompanhamento de perto, na R. Dr. Tavares de Macedo, 95. Venha fazer uma aula experimental.</p>
+    <div class="acts"><a class="btn main" href="https://wa.me/5521993908448?text=Ol%C3%A1%2C%20Studio%20Lu%20Menezes%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar aula experimental</a><a class="btn ghost" href="#grade">Ver horários</a></div>
+  </div>
+  <svg viewBox="0 0 400 340" role="img" aria-label="Ilustração de uma pessoa levantando um haltere">
+    <circle cx="200" cy="180" r="150" fill="#17191d"/>
+    <circle cx="200" cy="96" r="26" fill="#d9a580"/>
+    <path d="M200 124v90M200 214l-36 80M200 214l36 80" stroke="#f2f3f5" stroke-width="22" stroke-linecap="round"/>
+    <path d="M200 140l-70-40M200 140l70-40" stroke="#d9a580" stroke-width="16" stroke-linecap="round"/>
+    <path d="M100 84h200" stroke="#a3a8b3" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#c6f432"><rect x="76" y="56" width="22" height="56" rx="5"/><rect x="302" y="56" width="22" height="56" rx="5"/></g>
+  </svg>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Modalidades</h2>
+  <div class="cards" style="--cols:4">
+    <div class="card"><div class="ic" aria-hidden="true">🏋️</div><h3>Funcional</h3><p>Força e condicionamento em circuitos de 50 min.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🔥</div><h3>Pilates</h3><p>Postura, força e flexibilidade.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🧘</div><h3>Mobilidade</h3><p>Alongamento e prevenção de lesões.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">👤</div><h3>Personal</h3><p>Treino individual, no studio ou em casa.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="grade"><div class="wrap">
+  <h2>Grade de aulas</h2>
+  <div class="days" id="days" role="group" aria-label="Dia da semana"></div>
+  <div class="grade" id="lista" aria-live="polite"></div>
+</div></section>
+
+<section class="band alt plans" id="planos"><div class="wrap">
+  <h2>Planos</h2>
+  <div class="cards">
+    <div class="card"><h3>2x por semana</h3><b>Consulte</b><ul><li>Qualquer modalidade em grupo</li><li>Avaliação física</li></ul><a class="btn ghost" href="https://wa.me/5521993908448?text=Ol%C3%A1%2C%20Studio%20Lu%20Menezes%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Quero esse</a></div>
+    <div class="card top"><h3>Livre</h3><b>Consulte</b><ul><li>Aulas sem limite</li><li>Avaliação a cada 2 meses</li><li>App de treino</li></ul><a class="btn main" href="https://wa.me/5521993908448?text=Ol%C3%A1%2C%20Studio%20Lu%20Menezes%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Quero esse</a></div>
+    <div class="card"><h3>Personal</h3><b>Consulte</b><ul><li>Treino individual</li><li>Pacotes de 8 ou 12 aulas</li></ul><a class="btn ghost" href="https://wa.me/5521993908448?text=Ol%C3%A1%2C%20Studio%20Lu%20Menezes%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a></div>
+  </div>
+  <p class="mute" style="font-size:14px;margin-top:18px">Prévia feita pela Vesa Web a partir dos dados públicos do negócio. Textos, preços e imagens são ilustrativos: no site final entram as suas fotos, valores e informações.</p>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Venha conhecer o studio.</h2>
+  <p>Escolha um horário e venha conhecer o studio.</p>
+  <a class="btn" href="https://wa.me/5521993908448?text=Ol%C3%A1%2C%20Studio%20Lu%20Menezes%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Studio Lu Menezes · Icaraí, Niterói</span><span>Prévia feita pela <a href="https://vesaweb.com.br">Vesa Web</a></span></div></footer>
+<script>
+const G = {
+  Seg:[["06:30","Funcional","Equipe Lu Menezes"],["12:00","Pilates","Equipe Lu Menezes"],["19:00","Funcional","Equipe Lu Menezes"]],
+  Ter:[["07:00","Mobilidade","Equipe Lu Menezes"],["18:30","Pilates","Equipe Lu Menezes"],["20:00","Funcional","Equipe Lu Menezes"]],
+  Qua:[["06:30","Funcional","Equipe Lu Menezes"],["12:00","Pilates","Equipe Lu Menezes"],["19:00","Funcional","Equipe Lu Menezes"]],
+  Qui:[["07:00","Mobilidade","Equipe Lu Menezes"],["18:30","Pilates","Equipe Lu Menezes"],["20:00","Funcional","Equipe Lu Menezes"]],
+  Sex:[["06:30","Funcional","Equipe Lu Menezes"],["18:00","Pilates","Equipe Lu Menezes"]],
+  "Sáb":[["09:00","Funcional em dupla","Equipe Lu Menezes"],["10:30","Mobilidade","Equipe Lu Menezes"]]
+};
+const days = document.getElementById("days"), lista = document.getElementById("lista");
+days.innerHTML = Object.keys(G).map(d => `<button type="button" aria-pressed="false">${d}</button>`).join("");
+function show(d){ days.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.textContent === d));
+  lista.innerHTML = G[d].map(([h, a, p], i) => `<article class="aula"><time>${h}</time><div><h3>${a}</h3><p>${p} · 50 min</p></div><span>${(i * 3 + d.length) % 4 + 1} vagas</span></article>`).join(""); }
+days.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(b.textContent); });
+const hoje = ["Seg","Seg","Ter","Qua","Qui","Sex","Sáb"][new Date().getDay()]; show(hoje);
+</script>
+<script src="/faixa.js" data-plano="Profissional" defer></script>
+</body>
+</html>
