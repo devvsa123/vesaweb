@@ -417,6 +417,7 @@ footer span{flex:1 1 200px}
     <span>Sites para pequenos negócios.</span>
     <span>WhatsApp (21) 99796-8027</span>
     <span><a href="mailto:contato@vesaweb.com.br">contato@vesaweb.com.br</a></span>
+    <span>Sites para <a href="/sites/pilates-e-fisioterapia/">pilates e fisioterapia</a> · <a href="/sites/sobrancelhas-e-estetica/">sobrancelhas e estética</a> · <a href="/sites/personal-e-studio-de-treino/">personal e studio de treino</a></span>
     <span><a href="/termos/">Termos de serviço</a> · <a href="/privacidade/">Privacidade</a></span>
   </div>
 </footer>
@@ -426,7 +427,7 @@ footer span{flex:1 1 200px}
 // Configuração: número com DDI e DDD, só dígitos (ex.: "5521999999999")
 const cfg = {
   whatsapp: "5521997968027",
-  ramos: ["Condomínio","Finanças e contabilidade","Saúde e bem-estar","Beleza e estética","Restaurante, bar ou delivery","Loja ou comércio","Advocacia ou consultoria","Educação e cursos","Construção e reformas","Eventos e casamentos","Outro"],
+  ramos: ["Condomínio","Finanças e contabilidade","Saúde e bem-estar","Beleza e estética","Restaurante, bar ou delivery","Loja ou comércio","Advocacia ou consultoria","Educação e cursos","Academia, studio ou personal","Construção e reformas","Eventos e casamentos","Outro"],
   recursos: ["Botão de WhatsApp","Formulário de contato","Mapa e endereço","Galeria de fotos","Lista de serviços com preços","Agendamento","Depoimentos de clientes","Área restrita (clientes ou moradores)","Blog ou notícias"],
   exemplos: [
     {t:"Condomínios", d:"Mural de avisos, documentos e reserva de áreas comuns.", n:"Residencial Jardim das Flores", c:"#1d6b4f", u:"/exemplos/residencial-jardim-das-flores/"},
@@ -486,6 +487,7 @@ $("mensalGrid").innerHTML = cfg.mensal.map(p => `
   </article>`).join("");
 
 $("ramo").insertAdjacentHTML("beforeend", cfg.ramos.map(r => `<option>${esc(r)}</option>`).join(""));
+{ const r = new URLSearchParams(location.search).get("ramo"); if (r && cfg.ramos.includes(r)) $("ramo").value = r; }
 $("plano").insertAdjacentHTML("beforeend", cfg.planos.map(p => `<option>${esc(p.nome)} (R$ ${p.preco})</option>`).join("") + `<option>Site de casamento</option>`);
 $("recursos").innerHTML = cfg.recursos.map((r,i) => `<label><input type="checkbox" name="rec" value="${esc(r)}" id="rec${i}">${esc(r)}</label>`).join("");
 
