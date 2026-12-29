@@ -16,8 +16,9 @@ RAMOS = [
     "slug": "pilates-e-fisioterapia",
     "ramo_form": "Saúde e bem-estar",
     "titulo": "Site para studio de pilates e clínica de fisioterapia",
+    "regioes_titulo": "Onde atendemos",
     "h1": "Site para studio de pilates e clínica de fisioterapia",
-    "desc": "Site profissional para studio de pilates e clínica de fisioterapia em Niterói, Tijuca e Méier, com horários, convênios e agendamento pelo WhatsApp. Prévia grátis antes de pagar.",
+    "desc": "Site profissional para studio de pilates e clínica de fisioterapia em todo o Brasil (Niterói, Tijuca, Méier e outras cidades), com horários, convênios e agendamento pelo WhatsApp. Prévia grátis antes de pagar.",
     "lead": "Quem procura pilates ou fisioterapia quer saber três coisas antes de chamar: onde fica, se aceita o convênio e se tem horário. Um site bem feito responde isso em segundos e manda a pessoa direto para o seu WhatsApp.",
     "cor": "#1f8a8a", "cor2": "#e2f3f2",
     "dores": [
@@ -28,7 +29,7 @@ RAMOS = [
     "recursos": ["Especialidades e modalidades (pilates clínico, RPG, ortopedia, gestantes)", "Convênios aceitos e valor da avaliação", "Grade de horários e botão para agendar pelo WhatsApp", "Equipe com formação e registro no CREFITO", "Mapa, estacionamento e acessibilidade", "Política de privacidade (LGPD) quando tiver formulário"],
     "exemplo": ("/exemplos/clinica-de-fisioterapia/", "Movimento Fisioterapia", "agenda com dias e horários para escolher"),
     "plano": ("Profissional", "Até 5 páginas: modalidades, equipe, convênios e contato, com formulário."),
-    "regioes": "Atendemos studios e clínicas de Niterói (Icaraí, Santa Rosa, Centro), da Tijuca e de Vila Isabel, e do Méier e arredores. Tudo é feito online: você manda as informações pelo WhatsApp e recebe a prévia no celular.",
+    "regioes": "Atendemos studios e clínicas de Niterói (Icaraí, Santa Rosa, Centro), da Tijuca e de Vila Isabel, e do Méier e arredores. Também atendemos studios e clínicas de qualquer cidade do Brasil: tudo é feito online, você manda as informações pelo WhatsApp e recebe a prévia no celular.",
     "faq": [
       ("Dá para colocar agendamento online?", "Sim. No plano Completo, o site tem uma agenda de horários. Nos outros, o botão de agendar abre o WhatsApp com a mensagem pronta."),
       ("Posso mostrar os convênios?", "Sim. Listamos os convênios aceitos e o valor da avaliação particular, que são as perguntas mais comuns."),
@@ -40,7 +41,7 @@ RAMOS = [
     "ramo_form": "Beleza e estética",
     "titulo": "Site para designer de sobrancelhas e clínica de estética",
     "h1": "Site para designer de sobrancelhas e estética",
-    "desc": "Site para designer de sobrancelhas, lash e clínica de estética em Niterói, Tijuca e Méier, com tabela de preços, fotos dos trabalhos e agendamento pelo WhatsApp. Prévia grátis.",
+    "desc": "Site para designer de sobrancelhas, lash e clínica de estética em todo o Brasil, com atendimento online, com tabela de preços, fotos dos trabalhos e agendamento pelo WhatsApp. Prévia grátis.",
     "lead": "Sua cliente decide pelo resultado e pelo preço. Um site com a tabela de serviços, as fotos de antes e depois e o botão de agendar transforma quem viu o seu Instagram em horário marcado.",
     "cor": "#a23a6b", "cor2": "#f8e9ee",
     "dores": [
@@ -51,7 +52,7 @@ RAMOS = [
     "recursos": ["Tabela de serviços com preço e duração", "Galeria de trabalhos por serviço", "Botão de agendar pelo WhatsApp com o serviço escolhido", "Cuidados antes e depois de cada procedimento", "Endereço, horários e mapa", "Link para o seu Instagram"],
     "exemplo": ("/exemplos/studio-de-sobrancelhas/", "Studio Olhar", "tabela de preços e galeria de trabalhos"),
     "plano": ("Essencial ou Profissional", "Uma página já resolve para quem trabalha sozinha; com equipe ou muitos serviços, o Profissional."),
-    "regioes": "Fazemos sites para profissionais de beleza de Niterói (Icaraí, Ingá, Fonseca), da Tijuca e da Grande Tijuca, e do Méier, Cachambi e Engenho de Dentro. Atendimento todo online, pelo WhatsApp.",
+    "regioes": "Fazemos sites para profissionais de beleza de Niterói (Icaraí, Ingá, Fonseca), da Tijuca e da Grande Tijuca, e do Méier, Cachambi e Engenho de Dentro. E profissionais de qualquer cidade do Brasil, porque o atendimento é todo online, pelo WhatsApp.",
     "faq": [
       ("Atendo em casa ou em sala alugada. Preciso mostrar endereço?", "Não. Podemos mostrar só o bairro e combinar o endereço pelo WhatsApp."),
       ("Consigo trocar os preços depois?", "Sim. Na Manutenção, até 3 alterações por mês estão incluídas, como preços, fotos e horários."),
@@ -63,7 +64,7 @@ RAMOS = [
     "ramo_form": "Academia, studio ou personal",
     "titulo": "Site para personal trainer e studio de treino",
     "h1": "Site para personal trainer e studio de treino",
-    "desc": "Site para personal trainer, studio de treino funcional e academia pequena em Niterói, Tijuca e Méier, com planos, grade de aulas e aula experimental pelo WhatsApp. Prévia grátis.",
+    "desc": "Site para personal trainer, studio de treino funcional e academia pequena em todo o Brasil, com atendimento online, com planos, grade de aulas e aula experimental pelo WhatsApp. Prévia grátis.",
     "lead": "Quem quer começar a treinar compara preço, horário e distância. Com um site que mostra os planos, a grade de aulas e o botão de aula experimental, você sai na frente de quem só tem Instagram.",
     "cor": "#3a3f47", "cor2": "#eef6d6",
     "dores": [
@@ -74,7 +75,7 @@ RAMOS = [
     "recursos": ["Planos e valores com o que cada um inclui", "Grade de aulas por dia da semana", "Botão de aula experimental pelo WhatsApp", "Modalidades (funcional, HIIT, mobilidade, personal)", "Sobre você ou a equipe, com CREF", "Locais de atendimento (studio, condomínio, domicílio)"],
     "exemplo": ("/exemplos/academia-e-personal/", "Força Studio", "grade de aulas por dia e planos"),
     "plano": ("Essencial ou Profissional", "Personal: uma página resolve. Studio com grade e equipe: o Profissional."),
-    "regioes": "Atendemos personais e studios de Niterói (Icaraí, Santa Rosa, Região Oceânica), da Tijuca e de Vila Isabel, e do Méier e do Grande Méier. Tudo online: a prévia chega no seu WhatsApp.",
+    "regioes": "Atendemos personais e studios de Niterói (Icaraí, Santa Rosa, Região Oceânica), da Tijuca e de Vila Isabel, e do Méier e do Grande Méier. Também atendemos personais e studios de qualquer cidade do Brasil: tudo online, a prévia chega no seu WhatsApp.",
     "faq": [
       ("Sou personal e atendo em vários lugares. Funciona?", "Sim. O site mostra os bairros e condomínios onde você atende, sem precisar de endereço fixo."),
       ("Dá para vender pacote de aulas pelo site?", "Sim. Podemos colocar o link de pagamento do seu pacote, ou o botão que leva ao seu WhatsApp para fechar."),
@@ -122,6 +123,32 @@ RAMOS = [
       ("Até quando o site fica no ar?", "Até 6 meses depois do casamento, sem mensalidade. Depois, dá para manter por R$ 19 por mês."),
     ],
     "faq_fim": '<details><summary>E se a gente não gostar?</summary><p>A prévia é grátis e vocês podem pedir uma rodada de ajustes. Só pagam se aprovarem. Veja os <a href="/termos/">termos de serviço</a>.</p></details>',
+  },
+  {
+    "slug": "servicos-para-casa",
+    "curto": "Vidraçaria e serviços para casa",
+    "ramo_form": "Serviços para casa (vidraçaria, serralheria, ar-condicionado...)",
+    "titulo": "Site para vidraçaria, marmoraria, serralheria e serviços para casa",
+    "h1": "Site para vidraçaria e serviços para casa",
+    "desc": "Site para vidraçaria, marmoraria, serralheria, desentupidora e instalação de ar-condicionado, com serviços, fotos dos trabalhos e orçamento pelo WhatsApp. Atendimento online em todo o Brasil. Prévia grátis.",
+    "lead": "Quem precisa de um box, um conserto ou uma instalação pesquisa no Google, compara duas ou três empresas e chama a que passa mais confiança. Um site com os serviços, as fotos dos trabalhos e o botão de orçamento faz a sua empresa ser a escolhida.",
+    "cor": "#0b6e99", "cor2": "#e3eff5",
+    "dores": [
+      ("Cliente compara antes de chamar", "Fotos de trabalhos reais, garantia e anos de experiência no site mostram que a sua empresa é séria."),
+      ("Orçamento sem informação", "O formulário já pede o serviço, a medida e o bairro. Você recebe o pedido completo no WhatsApp."),
+      ("Só aparece quem está no Google", "Quem busca \"vidraçaria perto de mim\" ou \"desentupidora 24h\" encontra sites e o Google Maps. Sem site, o cliente vai para o concorrente."),
+    ],
+    "recursos": ["Lista de serviços, com preço a partir de quando fizer sentido", "Orçamento pelo WhatsApp com serviço, medida e bairro", "Galeria de trabalhos feitos", "Bairros e cidades atendidos", "Garantia e formas de pagamento", "Botão de urgência para chamados do dia"],
+    "exemplo": ("/exemplos/vidracaria/", "Vidraçaria Horizonte", "orçamento por medida pelo WhatsApp e galeria de trabalhos"),
+    "ficticio": "Empresa fictícia",
+    "plano": ("Essencial ou Profissional", "Uma página resolve para quem faz um serviço só; com vários serviços e galeria, o Profissional."),
+    "regioes_titulo": "Para empresas de qualquer cidade",
+    "regioes": "Fazemos sites para vidraçarias, marmorarias, serralherias, desentupidoras e técnicos de ar-condicionado de qualquer cidade do Brasil. Tudo é online: você manda as informações e as fotos pelo WhatsApp e recebe a prévia no celular. O site mostra os bairros e cidades que a sua empresa atende.",
+    "faq": [
+      ("Serve para outros serviços além de vidraçaria?", "Sim. O mesmo modelo funciona para marmoraria, serralheria, desentupidora, ar-condicionado, elétrica, pintura e outros serviços para casa."),
+      ("Tenho poucas fotos dos trabalhos. Tem problema?", "Não. Começamos com as que você tem, mesmo de celular, e você manda mais depois. Na Manutenção, a troca de fotos está incluída."),
+      ("O cliente consegue pedir orçamento pelo site?", "Sim. O formulário monta a mensagem com o serviço, a medida e o bairro e abre o seu WhatsApp."),
+    ],
   },
 ]
 
@@ -172,7 +199,7 @@ def pagina(r):
 <body>
 <nav><div class="wrap"><a class="logo" href="/">Vesa Web</a><a class="btn pri" href="{pedido}">Prévia grátis</a></div></nav>
 <header class="hero"><div class="wrap">
-  <p class="kick">{e(r.get("kick", "Niterói · Tijuca · Méier"))}</p>
+  <p class="kick">{e(r.get("kick", "Atendimento online em todo o Brasil"))}</p>
   <h1>{e(r['h1'])}</h1>
   <p class="lead">{e(r['lead'])}</p>
   <div class="acts"><a class="btn pri" href="{pedido}">Quero a prévia grátis do meu site</a><a class="btn sec" href="{ex_url}" target="_blank" rel="noopener">Ver um exemplo</a></div>
