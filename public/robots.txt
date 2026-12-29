@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /previa/
-Disallow: /assinar/
 Sitemap: https://vesaweb.com.br/sitemap.xml

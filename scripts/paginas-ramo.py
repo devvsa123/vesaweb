@@ -81,9 +81,65 @@ RAMOS = [
       ("Posso mudar a grade quando quiser?", "Sim. Na Manutenção, até 3 alterações por mês estão incluídas."),
     ],
   },
+  {
+    "slug": "site-de-casamento",
+    "curto": "Site de casamento",
+    "ramo_form": "Eventos e casamentos",
+    "kick": "Site de casamento · pagamento único",
+    "sub": "Vocês veem o site pronto antes de pagar. A partir de R$ 297, sem mensalidade.",
+    "titulo": "Site de casamento com lista de presentes por Pix, sem taxa",
+    "h1": "Site de casamento com lista de presentes por Pix, sem taxa",
+    "desc": "Site de casamento personalizado com confirmação de presença, contagem regressiva e lista de presentes por Pix direto para o casal, sem taxa sobre os presentes. Pagamento único a partir de R$ 297.",
+    "lead": "Tudo o que os convidados precisam num endereço só: data, local, traje, confirmação de presença e a lista de presentes. Os presentes em dinheiro caem por Pix direto na conta de vocês, sem nenhuma porcentagem no caminho.",
+    "cor": "#6f7d5c", "cor2": "#f1ebe1",
+    "dores_titulo": "Por que um site próprio",
+    "dores": [
+      ("Sem taxa sobre os presentes", "Nas plataformas de lista, cada presente paga uma taxa. Aqui o convidado faz o Pix na chave de vocês e o valor chega inteiro."),
+      ("Confirmação de presença organizada", "Os convidados confirmam pelo site e vocês param de caçar respostas no WhatsApp."),
+      ("Do jeito de vocês", "Cores, fotos e textos do casal, com a história de vocês, sem cara de modelo pronto."),
+    ],
+    "recursos": ["Contagem regressiva para o grande dia", "Nossa história, com fotos do casal", "Cerimônia e festa, com mapa, horário e traje", "Confirmação de presença (RSVP)", "Lista de presentes em cotas, paga por Pix direto para vocês", "Dicas de hospedagem e salão de beleza para quem vem de fora"],
+    "exemplo": ("/exemplos/casamento/", "Marina & Lucas", "contagem regressiva, confirmação de presença e lista de presentes"),
+    "ficticio": "Casal fictício",
+    "passo1": "Vocês contam sobre o casamento",
+    "passo4": "e fica no ar até 6 meses depois do casamento.",
+    "precos": '''<section class="band soft"><div class="wrap">
+  <h2>Quanto custa</h2>
+  <div class="prices two">
+    <div><b>Site do Casal</b><span>R$ 297</span><small>endereço nomes.vesaweb.com.br e ajustes até o grande dia</small></div>
+    <div><b>Site do Casal Premium</b><span>R$ 497</span><small>endereço próprio (ex.: marinaelucas.com.br) e álbum de fotos depois da festa</small></div>
+  </div>
+  <p>Pagamento único, em até 12x. Sem mensalidade: o site fica no ar até 6 meses depois do casamento. Se quiserem manter por mais tempo, custa R$ 19 por mês.</p>
+  <p class="rec"><b>Quanto as taxas das plataformas levam:</b> o iCasei cobra de 3,69% a 3,89% sobre a lista de presentes, conforme o plano, e o Casar.com informa 3,89%. A cada R$ 10.000 em presentes, isso dá de R$ 369 a R$ 389. Com o Pix direto, esse valor fica com vocês.</p>
+  <p class="small" style="color:var(--mute);opacity:1">Taxas consultadas em 29/12/2026 na <a href="https://suporte.icasei.com.br/hc/pt-br/articles/360004474992-Como-funciona-a-tarifa-na-lista-de-presentes-do-site-de-casamento">central de ajuda do iCasei</a> e na <a href="https://www.reclameaqui.com.br/casar-com/cobranca-abusiva-e-propaganda-enganosa-na-lista-de-presentes-online_vgT2BrPluk6lDAJb/">resposta do Casar.com no Reclame Aqui</a>. Podem mudar.</p>
+</div></section>''',
+    "regioes_titulo": "Para casais de qualquer lugar",
+    "regioes": "A Vesa Web fica no Rio de Janeiro, mas o site de casamento é feito todo online: vocês mandam as informações e as fotos pelo WhatsApp e recebem a prévia no celular. Atendemos casais de qualquer cidade.",
+    "faq": [
+      ("Como funciona a lista de presentes por Pix?", "Montamos a lista em cotas, como passagem da lua de mel ou jantar a dois. Ao escolher, o convidado vê o QR code e a chave Pix de vocês e paga direto no banco dele. A Vesa Web não passa pelo dinheiro e não cobra nada sobre os presentes."),
+      ("Os convidados confirmam presença pelo site?", "Sim. O convidado informa o nome e quantas pessoas vão, e vocês recebem as confirmações."),
+      ("Dá para usar um endereço com o nome de vocês?", "Sim. No Site do Casal Premium, registramos um endereço como marinaelucas.com.br no CPF de um de vocês."),
+      ("Até quando o site fica no ar?", "Até 6 meses depois do casamento, sem mensalidade. Depois, dá para manter por R$ 19 por mês."),
+    ],
+    "faq_fim": '<details><summary>E se a gente não gostar?</summary><p>A prévia é grátis e vocês podem pedir uma rodada de ajustes. Só pagam se aprovarem. Veja os <a href="/termos/">termos de serviço</a>.</p></details>',
+  },
 ]
 
 e = html.escape
+
+FAQ_DOMINIO = '<details><summary>O endereço do site fica no meu nome?</summary><p>Sim. O .com.br é registrado no seu CPF ou CNPJ, mesmo quando a Vesa Web paga o 1º ano. Veja os <a href="/termos/">termos de serviço</a>.</p></details>'
+
+PRECOS_NEGOCIO = '''<section class="band soft"><div class="wrap">
+  <h2>Quanto custa</h2>
+  <div class="prices">
+    <div><b>Essencial</b><span>R$ 397</span><small>1 página com o essencial</small></div>
+    <div><b>Profissional</b><span>R$ 597</span><small>até 5 páginas</small></div>
+    <div><b>Completo</b><span>R$ 897</span><small>até 10 páginas e agendamento</small></div>
+  </div>
+  <p>Pagamento único da criação, em até 12x. Depois, Hospedagem por R$ 19/mês ou Manutenção por R$ 49/mês, sem fidelidade. <a href="/#planos">Ver os planos completos</a>.</p>
+  <p class="rec"><b>Para o seu ramo, costuma bastar o {plano}.</b> {plano_d}</p>
+  <p class="lanc"><b>Condição de lançamento para os 5 primeiros clientes:</b> o endereço .com.br do 1º ano é por nossa conta e a manutenção é grátis por 3 meses. Em troca, pedimos um depoimento sobre o site.</p>
+</div></section>'''
 
 def pagina(r):
     url = f"{SITE}/sites/{r['slug']}/"
@@ -94,7 +150,8 @@ def pagina(r):
     dores = "".join(f'<div class="card"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in r["dores"])
     recs = "".join(f"<li>{e(x)}</li>" for x in r["recursos"])
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in r["faq"])
-    outros = " · ".join(f'<a href="/sites/{o["slug"]}/">{e(o["h1"].replace("Site para ", "").capitalize())}</a>' for o in RAMOS if o is not r)
+    precos = r["precos"] if "precos" in r else PRECOS_NEGOCIO.format(plano=e(r["plano"][0]), plano_d=e(r["plano"][1]))
+    outros = " · ".join(f'<a href="/sites/{o["slug"]}/">{e(o.get("curto") or o["h1"].replace("Site para ", "").capitalize())}</a>' for o in RAMOS if o is not r)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -115,15 +172,15 @@ def pagina(r):
 <body>
 <nav><div class="wrap"><a class="logo" href="/">Vesa Web</a><a class="btn pri" href="{pedido}">Prévia grátis</a></div></nav>
 <header class="hero"><div class="wrap">
-  <p class="kick">Niterói · Tijuca · Méier</p>
+  <p class="kick">{e(r.get("kick", "Niterói · Tijuca · Méier"))}</p>
   <h1>{e(r['h1'])}</h1>
   <p class="lead">{e(r['lead'])}</p>
   <div class="acts"><a class="btn pri" href="{pedido}">Quero a prévia grátis do meu site</a><a class="btn sec" href="{ex_url}" target="_blank" rel="noopener">Ver um exemplo</a></div>
-  <p class="small">Você vê o site pronto antes de pagar. Criação a partir de R$ 397, em até 12x.</p>
+  <p class="small">{e(r.get("sub", "Você vê o site pronto antes de pagar. Criação a partir de R$ 397, em até 12x."))}</p>
 </div></header>
 <main>
 <section class="band"><div class="wrap">
-  <h2>O que o site resolve no seu dia a dia</h2>
+  <h2>{e(r.get("dores_titulo", "O que o site resolve no seu dia a dia"))}</h2>
   <div class="cards">{dores}</div>
 </div></section>
 <section class="band soft"><div class="wrap split">
@@ -134,38 +191,28 @@ def pagina(r):
   <a class="ex" href="{ex_url}" target="_blank" rel="noopener">
     <span class="tag">Site de exemplo</span>
     <b>{e(ex_nome)}</b>
-    <span>Com {e(ex_rec)}. Negócio fictício, montado pela Vesa Web.</span>
+    <span>Com {e(ex_rec)}. {e(r.get("ficticio", "Negócio fictício"))}, montado pela Vesa Web.</span>
     <span class="go">Abrir o exemplo →</span>
   </a>
 </div></section>
 <section class="band"><div class="wrap">
   <h2>Como funciona</h2>
   <ol class="steps">
-    <li><b>Você conta sobre o negócio</b> no formulário, em 2 minutos.</li>
+    <li><b>{e(r.get('passo1', 'Você conta sobre o negócio'))}</b> no formulário, em 2 minutos.</li>
     <li><b>Em até 48 horas</b> recebe a prévia do site pronto no WhatsApp.</li>
     <li><b>Pede um ajuste</b> se quiser. Só paga se aprovar.</li>
-    <li><b>O site vai ao ar</b> no seu endereço, com 30 dias de garantia.</li>
+    <li><b>O site vai ao ar</b> {e(r.get('passo4', 'no seu endereço, com 30 dias de garantia.'))}</li>
   </ol>
 </div></section>
-<section class="band soft"><div class="wrap">
-  <h2>Quanto custa</h2>
-  <div class="prices">
-    <div><b>Essencial</b><span>R$ 397</span><small>1 página com o essencial</small></div>
-    <div><b>Profissional</b><span>R$ 597</span><small>até 5 páginas</small></div>
-    <div><b>Completo</b><span>R$ 897</span><small>até 10 páginas e agendamento</small></div>
-  </div>
-  <p>Pagamento único da criação, em até 12x. Depois, Hospedagem por R$ 19/mês ou Manutenção por R$ 49/mês, sem fidelidade. <a href="/#planos">Ver os planos completos</a>.</p>
-  <p class="rec"><b>Para o seu ramo, costuma bastar o {e(r['plano'][0])}.</b> {e(r['plano'][1])}</p>
-  <p class="lanc"><b>Condição de lançamento para os 5 primeiros clientes:</b> o endereço .com.br do 1º ano é por nossa conta e a manutenção é grátis por 3 meses. Em troca, pedimos um depoimento sobre o site.</p>
-</div></section>
+{precos}
 <section class="band"><div class="wrap">
-  <h2>Onde atendemos</h2>
+  <h2>{e(r.get("regioes_titulo", "Onde atendemos"))}</h2>
   <p>{e(r['regioes'])}</p>
 </div></section>
 <section class="band soft faq"><div class="wrap">
   <h2>Dúvidas</h2>
   {faq}
-  <details><summary>O endereço do site fica no meu nome?</summary><p>Sim. O .com.br é registrado no seu CPF ou CNPJ, mesmo quando a Vesa Web paga o 1º ano. Veja os <a href="/termos/">termos de serviço</a>.</p></details>
+  {r.get("faq_fim", FAQ_DOMINIO)}
 </div></section>
 <section class="band end"><div class="wrap">
   <h2>Veja o seu site antes de pagar</h2>

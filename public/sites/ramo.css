@@ -48,7 +48,8 @@ nav .btn{min-height:42px}
 @media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.steps{grid-template-columns:minmax(0,1fr)}}
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 20px}
-@media(max-width:620px){.prices{grid-template-columns:minmax(0,1fr)}}
+.prices.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:620px){.prices,.prices.two{grid-template-columns:minmax(0,1fr)}}
 .prices div{background:#fff;border-radius:14px;padding:16px 18px;display:grid}
 .prices span{font-size:32px;font-weight:800;line-height:1.1}
 .prices small{color:var(--mute);font-size:15px}
