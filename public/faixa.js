@@ -22,3 +22,6 @@
     '<a href="' + p.link + '" target="_blank" rel="noopener" style="margin-left:auto;background:#ffc93c;color:#111418;font-weight:800;border-radius:999px;padding:6px 16px;text-decoration:none">Aprovar e pagar</a>';
   document.body.prepend(bar);
 })();
+
+/* Contador de visitas sem cookies (mostra se o cliente abriu a prévia). */
+(() => { if (!document.querySelector('script[src$="/m.js"]')) { const s = document.createElement("script"); s.src = "/m.js"; s.defer = true; document.head.appendChild(s); } })();

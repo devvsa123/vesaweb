@@ -106,5 +106,6 @@ function calc(){ const m = +v.value, i = .008, t = m * ((1 + i) ** 24 - 1) / i;
   document.getElementById("vo").textContent = fmt(m); document.getElementById("r").textContent = fmt(Math.round(t / 100) * 100); }
 v.addEventListener("input", calc); calc();
 </script>
+<script src="/m.js" defer></script>
 </body>
 </html>

@@ -1,9 +1,16 @@
 {
   "name": "vesaweb",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": true,
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "CONTADOR", "class_name": "Contador" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Contador"] }]
 }

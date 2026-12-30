@@ -252,6 +252,7 @@ def pagina(r):
   <span>Outros ramos: {outros}</span>
   <span><a href="/termos/">Termos</a> · <a href="/privacidade/">Privacidade</a></span>
 </div></footer>
+<script src="/m.js" defer></script>
 </body>
 </html>
 """

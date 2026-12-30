@@ -106,5 +106,6 @@ function show(d){ days.querySelectorAll("button").forEach(b => b.setAttribute("a
 days.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(b.textContent); });
 const hoje = ["Seg","Seg","Ter","Qua","Qui","Sex","Sáb"][new Date().getDay()]; show(hoje);
 </script>
+<script src="/m.js" defer></script>
 </body>
 </html>
